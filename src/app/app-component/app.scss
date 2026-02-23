@@ -1,0 +1,198 @@
+@use '../../../styles/variables.scss' as *;
+
+:host {
+  display: block;
+  min-height: 100vh;
+}
+
+.todo-page {
+  min-height: 100vh;
+  padding: 32px 16px;
+  background: $background-color;
+}
+
+.todo-card {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+  border: 1px solid $border-color;
+  border-radius: 12px;
+  background: $modal-background-color;
+}
+
+.todo-card__header h1 {
+  margin: 0;
+  color: $text-color;
+}
+
+.todo-card__header p {
+  margin: 8px 0 0;
+  color: $inactive-text-color;
+}
+
+.todo-controls {
+  margin-top: 24px;
+  display: grid;
+  gap: 16px;
+}
+
+.todo-controls__group {
+  display: grid;
+  gap: 8px;
+}
+
+.todo-controls__row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+}
+
+.todo-label {
+  color: $text-color;
+  font-weight: 600;
+}
+
+.todo-input {
+  width: 100%;
+  height: 40px;
+  border: 1px solid $border-color;
+  border-radius: 8px;
+  padding: 0 12px;
+  font-size: 14px;
+  color: $text-color;
+}
+
+.todo-input:focus-visible {
+  outline: 1px solid $main-color;
+}
+
+.todo-button {
+  height: 40px;
+  border: 1px solid $border-color;
+  border-radius: 8px;
+  padding: 0 14px;
+  background: $modal-background-color;
+  cursor: pointer;
+}
+
+.todo-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.todo-button--primary {
+  border-color: $main-color;
+  background: $main-color;
+  color: $secondary-text-color;
+}
+
+.todo-button--danger {
+  border-color: #b52323;
+  background: #b52323;
+  color: $secondary-text-color;
+}
+
+.todo-error {
+  margin: 16px 0 0;
+  color: #b52323;
+}
+
+.todo-state {
+  margin: 24px 0 0;
+  color: $inactive-text-color;
+}
+
+.todo-list {
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid $row-border-color;
+}
+
+.todo-item {
+  display: grid;
+  grid-template-columns: auto auto 1fr auto;
+  gap: 12px;
+  align-items: center;
+  border-bottom: 1px solid $row-border-color;
+  padding: 10px 4px;
+}
+
+.todo-item:hover {
+  background: $hover-color;
+}
+
+.todo-item--busy {
+  opacity: 0.8;
+}
+
+.todo-item__input {
+  width: 100%;
+  border: 1px solid $border-color;
+  border-radius: 8px;
+  height: 36px;
+  padding: 0 10px;
+}
+
+.todo-item__input--readonly {
+  border: 1px solid transparent;
+  background: transparent;
+}
+
+.todo-item__actions {
+  display: flex;
+  gap: 8px;
+}
+
+.todo-icon-button {
+  width: 34px;
+  height: 34px;
+  border: 1px solid $border-color;
+  border-radius: 8px;
+  cursor: pointer;
+  background: $modal-background-color;
+}
+
+.todo-icon-button--danger {
+  border-color: #b52323;
+  color: #b52323;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: $disabled-background-color;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+.modal-window {
+  width: min(100%, 460px);
+  border-radius: 12px;
+  background: $modal-background-color;
+  padding: 20px;
+}
+
+.modal-window h2 {
+  margin: 0;
+  color: $text-color;
+}
+
+.modal-window p {
+  margin: 12px 0 0;
+  color: $text-color;
+}
+
+.modal-window__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+@media (max-width: 720px) {
+  .todo-controls__row {
+    grid-template-columns: 1fr;
+  }
+}

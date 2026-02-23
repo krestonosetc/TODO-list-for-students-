@@ -1,0 +1,5033 @@
+{
+  "comments": {
+    "taskId": "2",
+    "comments": "ПОЛУЧИЛОСЬ!!"
+  },
+  "tasks": [
+    {
+      "id": "2",
+      "task": "Выучить Typescript",
+      "isCompleted": false
+    },
+    {
+      "id": "3",
+      "task": "Покормить кошку 123",
+      "isCompleted": false
+    },
+    {
+      "id": "4",
+      "task": "Почитать Habr",
+      "isCompleted": false
+    },
+    {
+      "id": "4ab0",
+      "task": "Добавить debounce в поиск",
+      "isCompleted": false
+    },
+    {
+      "id": "5",
+      "task": "Купить продукты в магазине",
+      "isCompleted": false
+    },
+    {
+      "id": "6",
+      "task": "Сделать уборку в доме",
+      "isCompleted": false
+    },
+    {
+      "id": "7",
+      "task": "Позвонить другу Ивану",
+      "isCompleted": false
+    },
+    {
+      "id": "8",
+      "task": "Написать электронное письмо",
+      "isCompleted": false
+    },
+    {
+      "id": "9",
+      "task": "Поехать в кино на вечерний сеанс",
+      "isCompleted": false
+    },
+    {
+      "id": "10",
+      "task": "Запланировать отпуск",
+      "isCompleted": false
+    },
+    {
+      "id": "11",
+      "task": "Обновить драйверы на компьютере",
+      "isCompleted": false
+    },
+    {
+      "id": "12",
+      "task": "Купить билеты на концерт",
+      "isCompleted": false
+    },
+    {
+      "id": "13",
+      "task": "Сходить в спортзал",
+      "isCompleted": false
+    },
+    {
+      "id": "14",
+      "task": "Сделать резервную копию данных",
+      "isCompleted": false
+    },
+    {
+      "id": "15",
+      "task": "Прочитать новую статью по программированию",
+      "isCompleted": false
+    },
+    {
+      "id": "16",
+      "task": "Организовать встречу с коллегами",
+      "isCompleted": false
+    },
+    {
+      "id": "17",
+      "task": "Отправить посылку другу",
+      "isCompleted": false
+    },
+    {
+      "id": "18",
+      "task": "Изучить новый фреймворк",
+      "isCompleted": false
+    },
+    {
+      "id": "19",
+      "task": "Создать список целей на год",
+      "isCompleted": false
+    },
+    {
+      "id": "20",
+      "task": "Установить новое приложение",
+      "isCompleted": false
+    },
+    {
+      "id": "21",
+      "task": "Сделать транспортировку мебели",
+      "isCompleted": false
+    },
+    {
+      "id": "22",
+      "task": "Проверить счета и платежи",
+      "isCompleted": false
+    },
+    {
+      "id": "23",
+      "task": "Запланировать путешествие",
+      "isCompleted": false
+    },
+    {
+      "id": "24",
+      "task": "Подготовить презентацию",
+      "isCompleted": false
+    },
+    {
+      "id": "25",
+      "task": "Посетить врача на осмотр",
+      "isCompleted": false
+    },
+    {
+      "id": "26",
+      "task": "Помочь соседу с покраской",
+      "isCompleted": false
+    },
+    {
+      "id": "27",
+      "task": "Организовать праздничный ужин",
+      "isCompleted": false
+    },
+    {
+      "id": "28",
+      "task": "Написать код для нового функционала",
+      "isCompleted": false
+    },
+    {
+      "id": "29",
+      "task": "Пересмотреть портфель инвестиций",
+      "isCompleted": false
+    },
+    {
+      "id": "30",
+      "task": "Купить новое оборудование для офиса",
+      "isCompleted": false
+    },
+    {
+      "id": "31",
+      "task": "Научиться готовить новое блюдо",
+      "isCompleted": false
+    },
+    {
+      "id": "32",
+      "task": "Доделать проект до конца дня",
+      "isCompleted": false
+    },
+    {
+      "id": "33",
+      "task": "Обновить профиль в социальной сети",
+      "isCompleted": false
+    },
+    {
+      "id": "34",
+      "task": "Провести встречу с клиентом",
+      "isCompleted": false
+    },
+    {
+      "id": "35",
+      "task": "Срезать траву на участке",
+      "isCompleted": false
+    },
+    {
+      "id": "36",
+      "task": "Изучить документацию API",
+      "isCompleted": false
+    },
+    {
+      "id": "37",
+      "task": "Купить подарок для друга",
+      "isCompleted": false
+    },
+    {
+      "id": "38",
+      "task": "Написать код для тестов",
+      "isCompleted": false
+    },
+    {
+      "id": "39",
+      "task": "Перевести статью на английский",
+      "isCompleted": false
+    },
+    {
+      "id": "40",
+      "task": "Купить одежду на распродаже",
+      "isCompleted": false
+    },
+    {
+      "id": "41",
+      "task": "Посмотреть новый фильм",
+      "isCompleted": false
+    },
+    {
+      "id": "42",
+      "task": "Спланировать маркетинговую кампанию",
+      "isCompleted": false
+    },
+    {
+      "id": "43",
+      "task": "Исправить баг в приложении",
+      "isCompleted": false
+    },
+    {
+      "id": "44",
+      "task": "Записаться на йогу",
+      "isCompleted": false
+    },
+    {
+      "id": "45",
+      "task": "Провести анализ конкурентов",
+      "isCompleted": false
+    },
+    {
+      "id": "46",
+      "task": "Отредактировать фотографии",
+      "isCompleted": false
+    },
+    {
+      "id": "47",
+      "task": "Подготовить отчет о продажах",
+      "isCompleted": false
+    },
+    {
+      "id": "48",
+      "task": "Купить удобрение для растений",
+      "isCompleted": false
+    },
+    {
+      "id": "49",
+      "task": "Обновить резюме для работы",
+      "isCompleted": false
+    },
+    {
+      "id": "50",
+      "task": "Создать чек-лист проектов",
+      "isCompleted": false
+    },
+    {
+      "id": "51",
+      "task": "Сделать код ревью коллеге",
+      "isCompleted": false
+    },
+    {
+      "id": "52",
+      "task": "Посетить выставку искусства",
+      "isCompleted": false
+    },
+    {
+      "id": "53",
+      "task": "Обновить базу данных",
+      "isCompleted": false
+    },
+    {
+      "id": "54",
+      "task": "Запланировать обучение команды",
+      "isCompleted": false
+    },
+    {
+      "id": "55",
+      "task": "Купить новую клавиатуру",
+      "isCompleted": false
+    },
+    {
+      "id": "56",
+      "task": "Написать блог-пост",
+      "isCompleted": false
+    },
+    {
+      "id": "57",
+      "task": "Провести собеседование кандидата",
+      "isCompleted": false
+    },
+    {
+      "id": "58",
+      "task": "Сделать резервную копию важных файлов",
+      "isCompleted": false
+    },
+    {
+      "id": "59",
+      "task": "Купить книгу по разработке",
+      "isCompleted": false
+    },
+    {
+      "id": "60",
+      "task": "Обновить мобильное приложение",
+      "isCompleted": false
+    },
+    {
+      "id": "61",
+      "task": "Провести встречу планерку",
+      "isCompleted": false
+    },
+    {
+      "id": "62",
+      "task": "Купить еду для домашнего питомца",
+      "isCompleted": false
+    },
+    {
+      "id": "63",
+      "task": "Разобраться в новой библиотеке",
+      "isCompleted": false
+    },
+    {
+      "id": "64",
+      "task": "Сделать дизайн макета",
+      "isCompleted": false
+    },
+    {
+      "id": "65",
+      "task": "Посмотреть видеоуроки по Angular",
+      "isCompleted": false
+    },
+    {
+      "id": "66",
+      "task": "Купить товары для ремонта",
+      "isCompleted": false
+    },
+    {
+      "id": "67",
+      "task": "Написать технико-техническую документацию",
+      "isCompleted": false
+    },
+    {
+      "id": "68",
+      "task": "Провести презентацию проекта",
+      "isCompleted": false
+    },
+    {
+      "id": "69",
+      "task": "Зарегистрироваться на конференцию",
+      "isCompleted": false
+    },
+    {
+      "id": "70",
+      "task": "Купить новые кроссовки",
+      "isCompleted": false
+    },
+    {
+      "id": "71",
+      "task": "Изучить Kotlin для мобильной разработки",
+      "isCompleted": false
+    },
+    {
+      "id": "72",
+      "task": "Написать решение задачи на LeetCode",
+      "isCompleted": false
+    },
+    {
+      "id": "73",
+      "task": "Купить новую мышку для компьютера",
+      "isCompleted": false
+    },
+    {
+      "id": "74",
+      "task": "Организовать тим-билдинг событие",
+      "isCompleted": false
+    },
+    {
+      "id": "75",
+      "task": "Проверить качество кода",
+      "isCompleted": false
+    },
+    {
+      "id": "76",
+      "task": "Купить продукты для завтрака",
+      "isCompleted": false
+    },
+    {
+      "id": "77",
+      "task": "Посмотреть лекцию на YouTube",
+      "isCompleted": false
+    },
+    {
+      "id": "78",
+      "task": "Написать план развития команды",
+      "isCompleted": false
+    },
+    {
+      "id": "79",
+      "task": "Купить товары на Amazon",
+      "isCompleted": false
+    },
+    {
+      "id": "80",
+      "task": "Оптимизировать производительность сайта",
+      "isCompleted": false
+    },
+    {
+      "id": "81",
+      "task": "Встретиться с менеджером проекта",
+      "isCompleted": false
+    },
+    {
+      "id": "82",
+      "task": "Купить напитки в офис",
+      "isCompleted": false
+    },
+    {
+      "id": "83",
+      "task": "Написать пост в LinkedIn",
+      "isCompleted": false
+    },
+    {
+      "id": "84",
+      "task": "Провести опрос среди пользователей",
+      "isCompleted": false
+    },
+    {
+      "id": "85",
+      "task": "Купить новый монитор",
+      "isCompleted": false
+    },
+    {
+      "id": "86",
+      "task": "Разобраться с интеграцией микросервисов",
+      "isCompleted": false
+    },
+    {
+      "id": "87",
+      "task": "Посетить встречу разработчиков",
+      "isCompleted": false
+    },
+    {
+      "id": "88",
+      "task": "Купить расходники для дома",
+      "isCompleted": false
+    },
+    {
+      "id": "89",
+      "task": "Написать стресс-тесты для API",
+      "isCompleted": false
+    },
+    {
+      "id": "90",
+      "task": "Провести интервью кандидата на вакансию",
+      "isCompleted": false
+    },
+    {
+      "id": "91",
+      "task": "Купить украшения для комнаты",
+      "isCompleted": false
+    },
+    {
+      "id": "92",
+      "task": "Обновить все зависимости проекта",
+      "isCompleted": false
+    },
+    {
+      "id": "93",
+      "task": "Написать документацию модуля",
+      "isCompleted": false
+    },
+    {
+      "id": "94",
+      "task": "Купить товары по уходу за собой",
+      "isCompleted": false
+    },
+    {
+      "id": "95",
+      "task": "Создать баклог задач на спринт",
+      "isCompleted": false
+    },
+    {
+      "id": "96",
+      "task": "Провести ретроспективу проекта",
+      "isCompleted": false
+    },
+    {
+      "id": "97",
+      "task": "Купить подходящий кейс для ноутбука",
+      "isCompleted": false
+    },
+    {
+      "id": "98",
+      "task": "Изучить паттерны проектирования",
+      "isCompleted": false
+    },
+    {
+      "id": "99",
+      "task": "Написать инструкцию для пользователя",
+      "isCompleted": false
+    },
+    {
+      "id": "100",
+      "task": "Купить товары для уборки дома",
+      "isCompleted": false
+    },
+    {
+      "id": "101",
+      "task": "Посмотреть вебинар про DevOps",
+      "isCompleted": false
+    },
+    {
+      "id": "102",
+      "task": "Написать код для фильтрации данных",
+      "isCompleted": false
+    },
+    {
+      "id": "103",
+      "task": "Купить аксессуары для телефона",
+      "isCompleted": false
+    },
+    {
+      "id": "104",
+      "task": "Провести планирование следующего спринта",
+      "isCompleted": false
+    },
+    {
+      "id": "105",
+      "task": "Купить продукты на неделю",
+      "isCompleted": false
+    },
+    {
+      "id": "106",
+      "task": "Написать письмо клиенту",
+      "isCompleted": false
+    },
+    {
+      "id": "107",
+      "task": "Посмотреть новый сериал",
+      "isCompleted": false
+    },
+    {
+      "id": "108",
+      "task": "Исправить опечатку в документе",
+      "isCompleted": false
+    },
+    {
+      "id": "109",
+      "task": "Записаться к парикмахеру",
+      "isCompleted": false
+    },
+    {
+      "id": "110",
+      "task": "Подготовить слайды презентации",
+      "isCompleted": false
+    },
+    {
+      "id": "111",
+      "task": "Позвонить родителям",
+      "isCompleted": false
+    },
+    {
+      "id": "112",
+      "task": "Заполнить анкету",
+      "isCompleted": false
+    },
+    {
+      "id": "113",
+      "task": "Купить батарейки",
+      "isCompleted": false
+    },
+    {
+      "id": "114",
+      "task": "Сделать резервную копию",
+      "isCompleted": false
+    },
+    {
+      "id": "115",
+      "task": "Посетить собранию",
+      "isCompleted": false
+    },
+    {
+      "id": "116",
+      "task": "Обновить фильтры",
+      "isCompleted": false
+    },
+    {
+      "id": "117",
+      "task": "Написать отзыв",
+      "isCompleted": false
+    },
+    {
+      "id": "118",
+      "task": "Купить подарочную карту",
+      "isCompleted": false
+    },
+    {
+      "id": "119",
+      "task": "Проверить почту",
+      "isCompleted": false
+    },
+    {
+      "id": "120",
+      "task": "Организовать встречу",
+      "isCompleted": false
+    },
+    {
+      "id": "121",
+      "task": "Изучить новый алгоритм",
+      "isCompleted": false
+    },
+    {
+      "id": "122",
+      "task": "Купить сувенир",
+      "isCompleted": false
+    },
+    {
+      "id": "123",
+      "task": "Написать комментарий",
+      "isCompleted": false
+    },
+    {
+      "id": "124",
+      "task": "Посетить спортивный клуб",
+      "isCompleted": false
+    },
+    {
+      "id": "125",
+      "task": "Обновить настройки",
+      "isCompleted": false
+    },
+    {
+      "id": "126",
+      "task": "Купить новое полотенце",
+      "isCompleted": false
+    },
+    {
+      "id": "127",
+      "task": "Написать заявку",
+      "isCompleted": false
+    },
+    {
+      "id": "128",
+      "task": "Посмотреть фото",
+      "isCompleted": false
+    },
+    {
+      "id": "129",
+      "task": "Купить вещи на распродаже",
+      "isCompleted": false
+    },
+    {
+      "id": "130",
+      "task": "Проверить документы",
+      "isCompleted": false
+    },
+    {
+      "id": "131",
+      "task": "Написать пост в блог",
+      "isCompleted": false
+    },
+    {
+      "id": "132",
+      "task": "Купить закуски",
+      "isCompleted": false
+    },
+    {
+      "id": "133",
+      "task": "Посетить выставку",
+      "isCompleted": false
+    },
+    {
+      "id": "134",
+      "task": "Обновить профиль",
+      "isCompleted": false
+    },
+    {
+      "id": "135",
+      "task": "Написать отчет",
+      "isCompleted": false
+    },
+    {
+      "id": "136",
+      "task": "Купить лампочку",
+      "isCompleted": false
+    },
+    {
+      "id": "137",
+      "task": "Посмотреть видео",
+      "isCompleted": false
+    },
+    {
+      "id": "138",
+      "task": "Написать задачу",
+      "isCompleted": false
+    },
+    {
+      "id": "139",
+      "task": "Купить краски",
+      "isCompleted": false
+    },
+    {
+      "id": "140",
+      "task": "Посетить концерт",
+      "isCompleted": false
+    },
+    {
+      "id": "141",
+      "task": "Обновить ссылки",
+      "isCompleted": false
+    },
+    {
+      "id": "142",
+      "task": "Написать описание",
+      "isCompleted": false
+    },
+    {
+      "id": "143",
+      "task": "Купить свечи",
+      "isCompleted": false
+    },
+    {
+      "id": "144",
+      "task": "Посмотреть карту",
+      "isCompleted": false
+    },
+    {
+      "id": "145",
+      "task": "Написать замечание",
+      "isCompleted": false
+    },
+    {
+      "id": "146",
+      "task": "Купить зелень",
+      "isCompleted": false
+    },
+    {
+      "id": "147",
+      "task": "Посетить тренинг",
+      "isCompleted": false
+    },
+    {
+      "id": "148",
+      "task": "Обновить логин",
+      "isCompleted": false
+    },
+    {
+      "id": "149",
+      "task": "Написать форму",
+      "isCompleted": false
+    },
+    {
+      "id": "150",
+      "task": "Купить полотна",
+      "isCompleted": false
+    },
+    {
+      "id": "151",
+      "task": "Посмотреть статистику",
+      "isCompleted": false
+    },
+    {
+      "id": "152",
+      "task": "Написать код для функции",
+      "isCompleted": false
+    },
+    {
+      "id": "153",
+      "task": "Купить материал",
+      "isCompleted": false
+    },
+    {
+      "id": "154",
+      "task": "Посетить музей",
+      "isCompleted": false
+    },
+    {
+      "id": "155",
+      "task": "Обновить пароль",
+      "isCompleted": false
+    },
+    {
+      "id": "156",
+      "task": "Написать сценарий",
+      "isCompleted": false
+    },
+    {
+      "id": "157",
+      "task": "Купить инструмент",
+      "isCompleted": false
+    },
+    {
+      "id": "158",
+      "task": "Посмотреть трансляцию",
+      "isCompleted": false
+    },
+    {
+      "id": "159",
+      "task": "Написать интервью",
+      "isCompleted": false
+    },
+    {
+      "id": "160",
+      "task": "Купить косметику",
+      "isCompleted": false
+    },
+    {
+      "id": "161",
+      "task": "Посетить клинику",
+      "isCompleted": false
+    },
+    {
+      "id": "162",
+      "task": "Обновить ссылку",
+      "isCompleted": false
+    },
+    {
+      "id": "163",
+      "task": "Написать резюме",
+      "isCompleted": false
+    },
+    {
+      "id": "164",
+      "task": "Купить посуду",
+      "isCompleted": false
+    },
+    {
+      "id": "165",
+      "task": "Посмотреть тур",
+      "isCompleted": false
+    },
+    {
+      "id": "166",
+      "task": "Написать публикацию",
+      "isCompleted": false
+    },
+    {
+      "id": "167",
+      "task": "Купить украшение",
+      "isCompleted": false
+    },
+    {
+      "id": "168",
+      "task": "Посетить конференцию",
+      "isCompleted": false
+    },
+    {
+      "id": "169",
+      "task": "Обновить картинку",
+      "isCompleted": false
+    },
+    {
+      "id": "170",
+      "task": "Написать примечание",
+      "isCompleted": false
+    },
+    {
+      "id": "171",
+      "task": "Купить фрукты",
+      "isCompleted": false
+    },
+    {
+      "id": "172",
+      "task": "Посмотреть обзор",
+      "isCompleted": false
+    },
+    {
+      "id": "173",
+      "task": "Написать договор",
+      "isCompleted": false
+    },
+    {
+      "id": "174",
+      "task": "Купить нитки",
+      "isCompleted": false
+    },
+    {
+      "id": "175",
+      "task": "Посетить пляж",
+      "isCompleted": false
+    },
+    {
+      "id": "176",
+      "task": "Обновить лист",
+      "isCompleted": false
+    },
+    {
+      "id": "177",
+      "task": "Написать расписание",
+      "isCompleted": false
+    },
+    {
+      "id": "178",
+      "task": "Купить ягоды",
+      "isCompleted": false
+    },
+    {
+      "id": "179",
+      "task": "Посмотреть прогноз",
+      "isCompleted": false
+    },
+    {
+      "id": "180",
+      "task": "Написать завещание",
+      "isCompleted": false
+    },
+    {
+      "id": "181",
+      "task": "Купить молоко",
+      "isCompleted": false
+    },
+    {
+      "id": "182",
+      "task": "Посетить парк",
+      "isCompleted": false
+    },
+    {
+      "id": "183",
+      "task": "Обновить метаданные",
+      "isCompleted": false
+    },
+    {
+      "id": "184",
+      "task": "Написать конец",
+      "isCompleted": false
+    },
+    {
+      "id": "185",
+      "task": "Купить хлеб",
+      "isCompleted": false
+    },
+    {
+      "id": "186",
+      "task": "Посмотреть светила",
+      "isCompleted": false
+    },
+    {
+      "id": "187",
+      "task": "Написать абзац",
+      "isCompleted": false
+    },
+    {
+      "id": "188",
+      "task": "Купить масло",
+      "isCompleted": false
+    },
+    {
+      "id": "189",
+      "task": "Посетить ресторан",
+      "isCompleted": false
+    },
+    {
+      "id": "190",
+      "task": "Обновить домен",
+      "isCompleted": false
+    },
+    {
+      "id": "191",
+      "task": "Написать портрет",
+      "isCompleted": false
+    },
+    {
+      "id": "192",
+      "task": "Купить сыр",
+      "isCompleted": false
+    },
+    {
+      "id": "193",
+      "task": "Посмотреть галерею",
+      "isCompleted": false
+    },
+    {
+      "id": "194",
+      "task": "Написать песню",
+      "isCompleted": false
+    },
+    {
+      "id": "195",
+      "task": "Купить ребра",
+      "isCompleted": false
+    },
+    {
+      "id": "196",
+      "task": "Посетить сауну",
+      "isCompleted": false
+    },
+    {
+      "id": "197",
+      "task": "Обновить номер",
+      "isCompleted": false
+    },
+    {
+      "id": "198",
+      "task": "Написать письмо о помощи",
+      "isCompleted": false
+    },
+    {
+      "id": "199",
+      "task": "Купить напиток",
+      "isCompleted": false
+    },
+    {
+      "id": "200",
+      "task": "Посмотреть репетицию",
+      "isCompleted": false
+    },
+    {
+      "id": "201",
+      "task": "Написать рассказ",
+      "isCompleted": false
+    },
+    {
+      "id": "202",
+      "task": "Купить десерт",
+      "isCompleted": false
+    },
+    {
+      "id": "203",
+      "task": "Посетить театр",
+      "isCompleted": false
+    },
+    {
+      "id": "204",
+      "task": "Обновить версию",
+      "isCompleted": false
+    },
+    {
+      "id": "205",
+      "task": "Написать интродукцию",
+      "isCompleted": false
+    },
+    {
+      "id": "206",
+      "task": "Купить закуску",
+      "isCompleted": false
+    },
+    {
+      "id": "207",
+      "task": "Посмотреть репортаж",
+      "isCompleted": false
+    },
+    {
+      "id": "208",
+      "task": "Написать краткое",
+      "isCompleted": false
+    },
+    {
+      "id": "209",
+      "task": "Купить приправу",
+      "isCompleted": false
+    },
+    {
+      "id": "210",
+      "task": "Посетить библиотеку",
+      "isCompleted": false
+    },
+    {
+      "id": "211",
+      "task": "Обновить текст",
+      "isCompleted": false
+    },
+    {
+      "id": "212",
+      "task": "Написать вывод",
+      "isCompleted": false
+    },
+    {
+      "id": "213",
+      "task": "Купить напиток с газом",
+      "isCompleted": false
+    },
+    {
+      "id": "214",
+      "task": "Посмотреть стрим",
+      "isCompleted": false
+    },
+    {
+      "id": "215",
+      "task": "Написать итоги",
+      "isCompleted": false
+    },
+    {
+      "id": "216",
+      "task": "Купить каши",
+      "isCompleted": false
+    },
+    {
+      "id": "217",
+      "task": "Посетить выступление",
+      "isCompleted": false
+    },
+    {
+      "id": "218",
+      "task": "Обновить рамку",
+      "isCompleted": false
+    },
+    {
+      "id": "219",
+      "task": "Написать идею",
+      "isCompleted": false
+    },
+    {
+      "id": "220",
+      "task": "Купить сладости",
+      "isCompleted": false
+    },
+    {
+      "id": "221",
+      "task": "Посмотреть дебют",
+      "isCompleted": false
+    },
+    {
+      "id": "222",
+      "task": "Написать план работ",
+      "isCompleted": false
+    },
+    {
+      "id": "223",
+      "task": "Купить печенье",
+      "isCompleted": false
+    },
+    {
+      "id": "224",
+      "task": "Посетить мастер-класс",
+      "isCompleted": false
+    },
+    {
+      "id": "225",
+      "task": "Обновить таблицу",
+      "isCompleted": false
+    },
+    {
+      "id": "226",
+      "task": "Написать анализ",
+      "isCompleted": false
+    },
+    {
+      "id": "227",
+      "task": "Купить конфеты",
+      "isCompleted": false
+    },
+    {
+      "id": "228",
+      "task": "Посмотреть мюзикл",
+      "isCompleted": false
+    },
+    {
+      "id": "229",
+      "task": "Написать контент",
+      "isCompleted": false
+    },
+    {
+      "id": "230",
+      "task": "Купить шоколад",
+      "isCompleted": false
+    },
+    {
+      "id": "231",
+      "task": "Посетить школу",
+      "isCompleted": false
+    },
+    {
+      "id": "232",
+      "task": "Обновить интерфейс",
+      "isCompleted": false
+    },
+    {
+      "id": "233",
+      "task": "Написать авторское право",
+      "isCompleted": false
+    },
+    {
+      "id": "234",
+      "task": "Купить компоты",
+      "isCompleted": false
+    },
+    {
+      "id": "235",
+      "task": "Посмотреть юмор",
+      "isCompleted": false
+    },
+    {
+      "id": "236",
+      "task": "Написать декларацию",
+      "isCompleted": false
+    },
+    {
+      "id": "237",
+      "task": "Купить соки",
+      "isCompleted": false
+    },
+    {
+      "id": "238",
+      "task": "Посетить университет",
+      "isCompleted": false
+    },
+    {
+      "id": "239",
+      "task": "Обновить архив",
+      "isCompleted": false
+    },
+    {
+      "id": "240",
+      "task": "Написать аннотацию",
+      "isCompleted": false
+    },
+    {
+      "id": "241",
+      "task": "Купить смузи",
+      "isCompleted": false
+    },
+    {
+      "id": "242",
+      "task": "Посмотреть фильмы",
+      "isCompleted": false
+    },
+    {
+      "id": "243",
+      "task": "Написать аннулирование",
+      "isCompleted": false
+    },
+    {
+      "id": "244",
+      "task": "Купить лимонады",
+      "isCompleted": false
+    },
+    {
+      "id": "245",
+      "task": "Посетить лесхоз",
+      "isCompleted": false
+    },
+    {
+      "id": "246",
+      "task": "Обновить лицензию",
+      "isCompleted": false
+    },
+    {
+      "id": "247",
+      "task": "Написать агрегат",
+      "isCompleted": false
+    },
+    {
+      "id": "248",
+      "task": "Купить напиток со льдом",
+      "isCompleted": false
+    },
+    {
+      "id": "249",
+      "task": "Посмотреть новости",
+      "isCompleted": false
+    },
+    {
+      "id": "250",
+      "task": "Написать аккомодацию",
+      "isCompleted": false
+    },
+    {
+      "id": "251",
+      "task": "Купить эликсир",
+      "isCompleted": false
+    },
+    {
+      "id": "252",
+      "task": "Посетить зоопарк",
+      "isCompleted": false
+    },
+    {
+      "id": "253",
+      "task": "Обновить элементы",
+      "isCompleted": false
+    },
+    {
+      "id": "254",
+      "task": "Написать акваланг",
+      "isCompleted": false
+    },
+    {
+      "id": "255",
+      "task": "Купить нектар",
+      "isCompleted": false
+    },
+    {
+      "id": "256",
+      "task": "Посмотреть аквариум",
+      "isCompleted": false
+    },
+    {
+      "id": "257",
+      "task": "Написать акварель",
+      "isCompleted": false
+    },
+    {
+      "id": "258",
+      "task": "Купить квас",
+      "isCompleted": false
+    },
+    {
+      "id": "259",
+      "task": "Посетить конюшню",
+      "isCompleted": false
+    },
+    {
+      "id": "260",
+      "task": "Обновить модули",
+      "isCompleted": false
+    },
+    {
+      "id": "261",
+      "task": "Написать аксиома",
+      "isCompleted": false
+    },
+    {
+      "id": "262",
+      "task": "Купить пиво",
+      "isCompleted": false
+    },
+    {
+      "id": "263",
+      "task": "Посмотреть вино",
+      "isCompleted": false
+    },
+    {
+      "id": "264",
+      "task": "Написать аккуратность",
+      "isCompleted": false
+    },
+    {
+      "id": "265",
+      "task": "Купить алкоголь",
+      "isCompleted": false
+    },
+    {
+      "id": "266",
+      "task": "Посетить погреб",
+      "isCompleted": false
+    },
+    {
+      "id": "267",
+      "task": "Обновить ссылки в меню",
+      "isCompleted": false
+    },
+    {
+      "id": "268",
+      "task": "Написать альбом",
+      "isCompleted": false
+    },
+    {
+      "id": "269",
+      "task": "Купить коктейли",
+      "isCompleted": false
+    },
+    {
+      "id": "270",
+      "task": "Посмотреть ассортимент",
+      "isCompleted": false
+    },
+    {
+      "id": "271",
+      "task": "Написать альбомчик",
+      "isCompleted": false
+    },
+    {
+      "id": "272",
+      "task": "Купить напитки для вечеринки",
+      "isCompleted": false
+    },
+    {
+      "id": "273",
+      "task": "Посетить винотеку",
+      "isCompleted": false
+    },
+    {
+      "id": "274",
+      "task": "Обновить раздел магазина",
+      "isCompleted": false
+    },
+    {
+      "id": "275",
+      "task": "Написать альманах",
+      "isCompleted": false
+    },
+    {
+      "id": "276",
+      "task": "Купить специальные напитки",
+      "isCompleted": false
+    },
+    {
+      "id": "277",
+      "task": "Посмотреть каталог",
+      "isCompleted": false
+    },
+    {
+      "id": "278",
+      "task": "Написать альпийский",
+      "isCompleted": false
+    },
+    {
+      "id": "279",
+      "task": "Купить чай с молоком",
+      "isCompleted": false
+    },
+    {
+      "id": "280",
+      "task": "Посетить чайхану",
+      "isCompleted": false
+    },
+    {
+      "id": "281",
+      "task": "Обновить каталог товаров",
+      "isCompleted": false
+    },
+    {
+      "id": "282",
+      "task": "Написать амфитеатр",
+      "isCompleted": false
+    },
+    {
+      "id": "283",
+      "task": "Купить кофейные зёрна",
+      "isCompleted": false
+    },
+    {
+      "id": "284",
+      "task": "Посмотреть кофе",
+      "isCompleted": false
+    },
+    {
+      "id": "285",
+      "task": "Написать анализ стоимости",
+      "isCompleted": false
+    },
+    {
+      "id": "286",
+      "task": "Купить эспрессо",
+      "isCompleted": false
+    },
+    {
+      "id": "287",
+      "task": "Посетить кофейню",
+      "isCompleted": false
+    },
+    {
+      "id": "288",
+      "task": "Обновить прайс-лист",
+      "isCompleted": false
+    },
+    {
+      "id": "289",
+      "task": "Написать амбивалентность",
+      "isCompleted": false
+    },
+    {
+      "id": "290",
+      "task": "Купить капучиasdно",
+      "isCompleted": false
+    },
+    {
+      "id": "291",
+      "task": "Посмотреть латте",
+      "isCompleted": false
+    },
+    {
+      "id": "292",
+      "task": "Написать американо",
+      "isCompleted": false
+    },
+    {
+      "id": "293",
+      "task": "Купить питьевую воду",
+      "isCompleted": false
+    },
+    {
+      "id": "294",
+      "task": "Посетить питьевой бар",
+      "isCompleted": false
+    },
+    {
+      "id": "295",
+      "task": "Обновить меню напитков",
+      "isCompleted": false
+    },
+    {
+      "id": "296",
+      "task": "Написать минеральную воду",
+      "isCompleted": false
+    },
+    {
+      "id": "297",
+      "task": "Купить сокосмесь",
+      "isCompleted": false
+    },
+    {
+      "id": "298",
+      "task": "Посмотреть свежевыжатый сок",
+      "isCompleted": false
+    },
+    {
+      "id": "299",
+      "task": "Написать витаминизированный напиток",
+      "isCompleted": false
+    },
+    {
+      "id": "300",
+      "task": "Купить биойогурт",
+      "isCompleted": false
+    },
+    {
+      "id": "301",
+      "task": "Посетить молочный магазин",
+      "isCompleted": false
+    },
+    {
+      "id": "302",
+      "task": "Обновить молочный отдел",
+      "isCompleted": false
+    },
+    {
+      "id": "303",
+      "task": "Написать альбумин",
+      "isCompleted": false
+    },
+    {
+      "id": "304",
+      "task": "Купить кисломолочный продукт",
+      "isCompleted": false
+    },
+    {
+      "id": "305",
+      "task": "Посмотреть ассортимент молочных",
+      "isCompleted": false
+    },
+    {
+      "id": "306",
+      "task": "Написать творог",
+      "isCompleted": false
+    },
+    {
+      "id": "307",
+      "task": "Купить ряженку",
+      "isCompleted": false
+    },
+    {
+      "id": "308",
+      "task": "Посетить молочную ферму",
+      "isCompleted": false
+    },
+    {
+      "id": "309",
+      "task": "Обновить холодильник",
+      "isCompleted": false
+    },
+    {
+      "id": "310",
+      "task": "Написать сметану",
+      "isCompleted": false
+    },
+    {
+      "id": "311",
+      "task": "Купить сливочное масло",
+      "isCompleted": false
+    },
+    {
+      "id": "312",
+      "task": "Посмотреть масло оливковое",
+      "isCompleted": false
+    },
+    {
+      "id": "313",
+      "task": "Написать масло растительное",
+      "isCompleted": false
+    },
+    {
+      "id": "314",
+      "task": "Купить масло из орехов",
+      "isCompleted": false
+    },
+    {
+      "id": "315",
+      "task": "Посетить масляный отдел",
+      "isCompleted": false
+    },
+    {
+      "id": "316",
+      "task": "Обновить жиры в рационе",
+      "isCompleted": false
+    },
+    {
+      "id": "317",
+      "task": "Написать маргарин",
+      "isCompleted": false
+    },
+    {
+      "id": "318",
+      "task": "Купить жир животный",
+      "isCompleted": false
+    },
+    {
+      "id": "319",
+      "task": "Посмотреть бекон",
+      "isCompleted": false
+    },
+    {
+      "id": "320",
+      "task": "Написать салин",
+      "isCompleted": false
+    },
+    {
+      "id": "321",
+      "task": "Купить селедку",
+      "isCompleted": false
+    },
+    {
+      "id": "322",
+      "task": "Посетить рыбный магазин",
+      "isCompleted": false
+    },
+    {
+      "id": "323",
+      "task": "Обновить рыбный отдел",
+      "isCompleted": false
+    },
+    {
+      "id": "324",
+      "task": "Написать минтай",
+      "isCompleted": false
+    },
+    {
+      "id": "325",
+      "task": "Купить судак",
+      "isCompleted": false
+    },
+    {
+      "id": "326",
+      "task": "Посмотреть окуня",
+      "isCompleted": false
+    },
+    {
+      "id": "327",
+      "task": "Написать пикшу",
+      "isCompleted": false
+    },
+    {
+      "id": "328",
+      "task": "Купить форель",
+      "isCompleted": false
+    },
+    {
+      "id": "329",
+      "task": "Посетить водоём для рыбалки",
+      "isCompleted": false
+    },
+    {
+      "id": "330",
+      "task": "Обновить живую рыбу",
+      "isCompleted": false
+    },
+    {
+      "id": "331",
+      "task": "Написать угря",
+      "isCompleted": false
+    },
+    {
+      "id": "332",
+      "task": "Купить карпа",
+      "isCompleted": false
+    },
+    {
+      "id": "333",
+      "task": "Посмотреть щуку",
+      "isCompleted": false
+    },
+    {
+      "id": "334",
+      "task": "Написать линя",
+      "isCompleted": false
+    },
+    {
+      "id": "335",
+      "task": "Купить сазана",
+      "isCompleted": false
+    },
+    {
+      "id": "336",
+      "task": "Посетить рыбопровод",
+      "isCompleted": false
+    },
+    {
+      "id": "337",
+      "task": "Обновить ледяную воду",
+      "isCompleted": false
+    },
+    {
+      "id": "338",
+      "task": "Написать мясо",
+      "isCompleted": false
+    },
+    {
+      "id": "339",
+      "task": "Купить курицу",
+      "isCompleted": false
+    },
+    {
+      "id": "340",
+      "task": "Посмотреть индейку",
+      "isCompleted": false
+    },
+    {
+      "id": "341",
+      "task": "Написать гусятину",
+      "isCompleted": false
+    },
+    {
+      "id": "342",
+      "task": "Купить утку",
+      "isCompleted": false
+    },
+    {
+      "id": "343",
+      "task": "Посетить мясную лавку",
+      "isCompleted": false
+    },
+    {
+      "id": "344",
+      "task": "Обновить прилавок мясных",
+      "isCompleted": false
+    },
+    {
+      "id": "345",
+      "task": "Написать баранину",
+      "isCompleted": false
+    },
+    {
+      "id": "346",
+      "task": "Купить говядину",
+      "isCompleted": false
+    },
+    {
+      "id": "347",
+      "task": "Посмотреть свинину",
+      "isCompleted": false
+    },
+    {
+      "id": "348",
+      "task": "Написать крольчатину",
+      "isCompleted": false
+    },
+    {
+      "id": "349",
+      "task": "Купить дичь",
+      "isCompleted": false
+    },
+    {
+      "id": "350",
+      "task": "Посетить охотничий магазин",
+      "isCompleted": false
+    },
+    {
+      "id": "351",
+      "task": "Обновить мясные консервы",
+      "isCompleted": false
+    },
+    {
+      "id": "352",
+      "task": "Написать фарш",
+      "isCompleted": false
+    },
+    {
+      "id": "353",
+      "task": "Купить колбасу",
+      "isCompleted": false
+    },
+    {
+      "id": "354",
+      "task": "Посмотреть сосиски",
+      "isCompleted": false
+    },
+    {
+      "id": "355",
+      "task": "Написать сардельки",
+      "isCompleted": false
+    },
+    {
+      "id": "356",
+      "task": "Купить беконные полоски",
+      "isCompleted": false
+    },
+    {
+      "id": "357",
+      "task": "Посетить бутерброд-бар",
+      "isCompleted": false
+    },
+    {
+      "id": "358",
+      "task": "Обновить деликатесы",
+      "isCompleted": false
+    },
+    {
+      "id": "359",
+      "task": "Написать ветчину",
+      "isCompleted": false
+    },
+    {
+      "id": "360",
+      "task": "Купить буженину",
+      "isCompleted": false
+    },
+    {
+      "id": "361",
+      "task": "Посмотреть копченую грудку",
+      "isCompleted": false
+    },
+    {
+      "id": "362",
+      "task": "Написать паштет",
+      "isCompleted": false
+    },
+    {
+      "id": "363",
+      "task": "Купить ливер",
+      "isCompleted": false
+    },
+    {
+      "id": "364",
+      "task": "Посетить кулинарию",
+      "isCompleted": false
+    },
+    {
+      "id": "365",
+      "task": "Обновить готовые блюда",
+      "isCompleted": false
+    },
+    {
+      "id": "366",
+      "task": "Написать рагу",
+      "isCompleted": false
+    },
+    {
+      "id": "367",
+      "task": "Купить гуляш",
+      "isCompleted": false
+    },
+    {
+      "id": "368",
+      "task": "Посмотреть капусту тушёную",
+      "isCompleted": false
+    },
+    {
+      "id": "369",
+      "task": "Написать борщ",
+      "isCompleted": false
+    },
+    {
+      "id": "370",
+      "task": "Купить щи",
+      "isCompleted": false
+    },
+    {
+      "id": "371",
+      "task": "Посетить супу-лавку",
+      "isCompleted": false
+    },
+    {
+      "id": "372",
+      "task": "Обновить горячие блюда",
+      "isCompleted": false
+    },
+    {
+      "id": "373",
+      "task": "Написать бульон",
+      "isCompleted": false
+    },
+    {
+      "id": "374",
+      "task": "Купить солянку",
+      "isCompleted": false
+    },
+    {
+      "id": "375",
+      "task": "Посмотреть уху",
+      "isCompleted": false
+    },
+    {
+      "id": "376",
+      "task": "Написать супчик",
+      "isCompleted": false
+    },
+    {
+      "id": "377",
+      "task": "Купить холодец",
+      "isCompleted": false
+    },
+    {
+      "id": "378",
+      "task": "Посетить винный магазин",
+      "isCompleted": false
+    },
+    {
+      "id": "379",
+      "task": "Обновить холодные закуски",
+      "isCompleted": false
+    },
+    {
+      "id": "380",
+      "task": "Написать салат",
+      "isCompleted": false
+    },
+    {
+      "id": "381",
+      "task": "Купить амулет добра",
+      "isCompleted": false
+    },
+    {
+      "id": "382",
+      "task": "Посмотреть амулет удачи",
+      "isCompleted": false
+    },
+    {
+      "id": "383",
+      "task": "Написать амурскую лайку",
+      "isCompleted": false
+    },
+    {
+      "id": "384",
+      "task": "Купить собаку",
+      "isCompleted": false
+    },
+    {
+      "id": "385",
+      "task": "Посетить приют животных",
+      "isCompleted": false
+    },
+    {
+      "id": "386",
+      "task": "Обновить хозяйство",
+      "isCompleted": false
+    },
+    {
+      "id": "387",
+      "task": "Написать кошку",
+      "isCompleted": false
+    },
+    {
+      "id": "388",
+      "task": "Купить кролика",
+      "isCompleted": false
+    },
+    {
+      "id": "389",
+      "task": "Посмотреть хомяка",
+      "isCompleted": false
+    },
+    {
+      "id": "390",
+      "task": "Написать черепаху",
+      "isCompleted": false
+    },
+    {
+      "id": "391",
+      "task": "Купить аквариумных рыбок",
+      "isCompleted": false
+    },
+    {
+      "id": "392",
+      "task": "Посетить зоомагазин",
+      "isCompleted": false
+    },
+    {
+      "id": "393",
+      "task": "Обновить корма для животных",
+      "isCompleted": false
+    },
+    {
+      "id": "394",
+      "task": "Написать попугайчика",
+      "isCompleted": false
+    },
+    {
+      "id": "395",
+      "task": "Купить канарейку",
+      "isCompleted": false
+    },
+    {
+      "id": "396",
+      "task": "Посмотреть соловья",
+      "isCompleted": false
+    },
+    {
+      "id": "397",
+      "task": "Написать фазана",
+      "isCompleted": false
+    },
+    {
+      "id": "398",
+      "task": "Купить перепела",
+      "isCompleted": false
+    },
+    {
+      "id": "399",
+      "task": "Посетить птичайку",
+      "isCompleted": false
+    },
+    {
+      "id": "400",
+      "task": "Обновить птичьи клетки",
+      "isCompleted": false
+    },
+    {
+      "id": "401",
+      "task": "Написать ёжика",
+      "isCompleted": false
+    },
+    {
+      "id": "402",
+      "task": "Купить барсука",
+      "isCompleted": false
+    },
+    {
+      "id": "403",
+      "task": "Посмотреть енота",
+      "isCompleted": false
+    },
+    {
+      "id": "404",
+      "task": "Написать опоссума",
+      "isCompleted": false
+    },
+    {
+      "id": "405",
+      "task": "Купить дикобраза",
+      "isCompleted": false
+    },
+    {
+      "id": "406",
+      "task": "Посетить диких животных",
+      "isCompleted": false
+    },
+    {
+      "id": "407",
+      "task": "Обновить информацию о животных",
+      "isCompleted": false
+    },
+    {
+      "id": "408",
+      "task": "Написать кабана",
+      "isCompleted": false
+    },
+    {
+      "id": "409",
+      "task": "Купить лисицу",
+      "isCompleted": false
+    },
+    {
+      "id": "410",
+      "task": "Посмотреть волка",
+      "isCompleted": false
+    },
+    {
+      "id": "411",
+      "task": "Написать медведя",
+      "isCompleted": false
+    },
+    {
+      "id": "412",
+      "task": "Купить льва",
+      "isCompleted": false
+    },
+    {
+      "id": "413",
+      "task": "Посетить зверинец",
+      "isCompleted": false
+    },
+    {
+      "id": "414",
+      "task": "Обновить информацию о хищниках",
+      "isCompleted": false
+    },
+    {
+      "id": "415",
+      "task": "Написать тигра",
+      "isCompleted": false
+    },
+    {
+      "id": "416",
+      "task": "Купить ягуара",
+      "isCompleted": false
+    },
+    {
+      "id": "417",
+      "task": "Посмотреть леопарда",
+      "isCompleted": false
+    },
+    {
+      "id": "418",
+      "task": "Написать гепарда",
+      "isCompleted": false
+    },
+    {
+      "id": "419",
+      "task": "Купить пантеру",
+      "isCompleted": false
+    },
+    {
+      "id": "420",
+      "task": "Посетить большой кошачий дом",
+      "isCompleted": false
+    },
+    {
+      "id": "421",
+      "task": "Обновить информацию о кошачьих",
+      "isCompleted": false
+    },
+    {
+      "id": "422",
+      "task": "Написать рысь",
+      "isCompleted": false
+    },
+    {
+      "id": "423",
+      "task": "Купить caracal",
+      "isCompleted": false
+    },
+    {
+      "id": "424",
+      "task": "Посмотреть сервала",
+      "isCompleted": false
+    },
+    {
+      "id": "425",
+      "task": "Написать гепардончика",
+      "isCompleted": false
+    },
+    {
+      "id": "426",
+      "task": "Купить шакала",
+      "isCompleted": false
+    },
+    {
+      "id": "427",
+      "task": "Посетить центр спасения животных",
+      "isCompleted": false
+    },
+    {
+      "id": "428",
+      "task": "Обновить информацию о спасении",
+      "isCompleted": false
+    },
+    {
+      "id": "429",
+      "task": "Написать гиену",
+      "isCompleted": false
+    },
+    {
+      "id": "430",
+      "task": "Купить полукота",
+      "isCompleted": false
+    },
+    {
+      "id": "431",
+      "task": "Посмотреть генеты",
+      "isCompleted": false
+    },
+    {
+      "id": "432",
+      "task": "Написать виверр",
+      "isCompleted": false
+    },
+    {
+      "id": "433",
+      "task": "Купить мангусты",
+      "isCompleted": false
+    },
+    {
+      "id": "434",
+      "task": "Посетить музей флоры и фауны",
+      "isCompleted": false
+    },
+    {
+      "id": "435",
+      "task": "Обновить выставку млекопитающих",
+      "isCompleted": false
+    },
+    {
+      "id": "436",
+      "task": "Написать сурикатов",
+      "isCompleted": false
+    },
+    {
+      "id": "437",
+      "task": "Купить енотов",
+      "isCompleted": false
+    },
+    {
+      "id": "438",
+      "task": "Посмотреть на дикобразов",
+      "isCompleted": false
+    },
+    {
+      "id": "439",
+      "task": "Написать белку",
+      "isCompleted": false
+    },
+    {
+      "id": "440",
+      "task": "Купить бобра",
+      "isCompleted": false
+    },
+    {
+      "id": "441",
+      "task": "Посетить ласкин",
+      "isCompleted": false
+    },
+    {
+      "id": "442",
+      "task": "Обновить выставку грызунов",
+      "isCompleted": false
+    },
+    {
+      "id": "443",
+      "task": "Написать горностая",
+      "isCompleted": false
+    },
+    {
+      "id": "444",
+      "task": "Купить куницу",
+      "isCompleted": false
+    },
+    {
+      "id": "445",
+      "task": "Посмотреть норку",
+      "isCompleted": false
+    },
+    {
+      "id": "446",
+      "task": "Написать барсука",
+      "isCompleted": false
+    },
+    {
+      "id": "447",
+      "task": "Купить выдру",
+      "isCompleted": false
+    },
+    {
+      "id": "448",
+      "task": "Посетить обитель хищников",
+      "isCompleted": false
+    },
+    {
+      "id": "449",
+      "task": "Обновить содержание хищников",
+      "isCompleted": false
+    },
+    {
+      "id": "450",
+      "task": "Написать росомаху",
+      "isCompleted": false
+    },
+    {
+      "id": "451",
+      "task": "Купить тагуана",
+      "isCompleted": false
+    },
+    {
+      "id": "452",
+      "task": "Посмотреть ленивца",
+      "isCompleted": false
+    },
+    {
+      "id": "453",
+      "task": "Написать броненосца",
+      "isCompleted": false
+    },
+    {
+      "id": "454",
+      "task": "Купить анаконду",
+      "isCompleted": false
+    },
+    {
+      "id": "455",
+      "task": "Посетить змеиный край",
+      "isCompleted": false
+    },
+    {
+      "id": "456",
+      "task": "Обновить информацию о рептилиях",
+      "isCompleted": false
+    },
+    {
+      "id": "457",
+      "task": "Написать питона",
+      "isCompleted": false
+    },
+    {
+      "id": "458",
+      "task": "Купить удава",
+      "isCompleted": false
+    },
+    {
+      "id": "459",
+      "task": "Посмотреть кобру",
+      "isCompleted": false
+    },
+    {
+      "id": "460",
+      "task": "Написать гадюку",
+      "isCompleted": false
+    },
+    {
+      "id": "461",
+      "task": "Купить аспида",
+      "isCompleted": false
+    },
+    {
+      "id": "462",
+      "task": "Посетить змеиный парк",
+      "isCompleted": false
+    },
+    {
+      "id": "463",
+      "task": "Обновить коллекцию змей",
+      "isCompleted": false
+    },
+    {
+      "id": "464",
+      "task": "Написать ужа",
+      "isCompleted": false
+    },
+    {
+      "id": "465",
+      "task": "Купить полоза",
+      "isCompleted": false
+    },
+    {
+      "id": "466",
+      "task": "Посмотреть медянку",
+      "isCompleted": false
+    },
+    {
+      "id": "467",
+      "task": "Написать льстной",
+      "isCompleted": false
+    },
+    {
+      "id": "468",
+      "task": "Купить гремучей змеи",
+      "isCompleted": false
+    },
+    {
+      "id": "469",
+      "task": "Посетить террариум",
+      "isCompleted": false
+    },
+    {
+      "id": "470",
+      "task": "Обновить террариумное оборудование",
+      "isCompleted": false
+    },
+    {
+      "id": "471",
+      "task": "Написать ящерицу",
+      "isCompleted": false
+    },
+    {
+      "id": "472",
+      "task": "Купить варана",
+      "isCompleted": false
+    },
+    {
+      "id": "473",
+      "task": "Посмотреть агаму",
+      "isCompleted": false
+    },
+    {
+      "id": "474",
+      "task": "Написать хамелеона",
+      "isCompleted": false
+    },
+    {
+      "id": "475",
+      "task": "Купить геккона",
+      "isCompleted": false
+    },
+    {
+      "id": "476",
+      "task": "Посетить ящеричий мир",
+      "isCompleted": false
+    },
+    {
+      "id": "477",
+      "task": "Обновить оборудование ящериц",
+      "isCompleted": false
+    },
+    {
+      "id": "478",
+      "task": "Написать игуану",
+      "isCompleted": false
+    },
+    {
+      "id": "479",
+      "task": "Купить сцинка",
+      "isCompleted": false
+    },
+    {
+      "id": "480",
+      "task": "Посмотреть сумчатые",
+      "isCompleted": false
+    },
+    {
+      "id": "481",
+      "task": "Написать кенгуру",
+      "isCompleted": false
+    },
+    {
+      "id": "482",
+      "task": "Купить коалу",
+      "isCompleted": false
+    },
+    {
+      "id": "483",
+      "task": "Посетить австралийский зоопарк",
+      "isCompleted": false
+    },
+    {
+      "id": "484",
+      "task": "Обновить австралийский раздел",
+      "isCompleted": false
+    },
+    {
+      "id": "485",
+      "task": "Написать вомбата",
+      "isCompleted": false
+    },
+    {
+      "id": "486",
+      "task": "Купить опоссума",
+      "isCompleted": false
+    },
+    {
+      "id": "487",
+      "task": "Посмотреть валлаби",
+      "isCompleted": false
+    },
+    {
+      "id": "488",
+      "task": "Написать бандикута",
+      "isCompleted": false
+    },
+    {
+      "id": "489",
+      "task": "Купить сахарного опоссума",
+      "isCompleted": false
+    },
+    {
+      "id": "490",
+      "task": "Посетить кормушке",
+      "isCompleted": false
+    },
+    {
+      "id": "491",
+      "task": "Обновить запас корма",
+      "isCompleted": false
+    },
+    {
+      "id": "492",
+      "task": "Написать ленивца",
+      "isCompleted": false
+    },
+    {
+      "id": "493",
+      "task": "Купить броненосца",
+      "isCompleted": false
+    },
+    {
+      "id": "494",
+      "task": "Посмотреть муравьеда",
+      "isCompleted": false
+    },
+    {
+      "id": "495",
+      "task": "Написать капибару",
+      "isCompleted": false
+    },
+    {
+      "id": "496",
+      "task": "Купить нутрию",
+      "isCompleted": false
+    },
+    {
+      "id": "497",
+      "task": "Посетить водоём с животными",
+      "isCompleted": false
+    },
+    {
+      "id": "498",
+      "task": "Обновить водоём",
+      "isCompleted": false
+    },
+    {
+      "id": "499",
+      "task": "Написать выхухоля",
+      "isCompleted": false
+    },
+    {
+      "id": "500",
+      "task": "Купить барсука из Европы",
+      "isCompleted": false
+    },
+    {
+      "id": "501",
+      "task": "Посмотреть суслика",
+      "isCompleted": false
+    },
+    {
+      "id": "502",
+      "task": "Написать сурка",
+      "isCompleted": false
+    },
+    {
+      "id": "503",
+      "task": "Купить бурундука",
+      "isCompleted": false
+    },
+    {
+      "id": "504",
+      "task": "Посетить последнюю страницу животных",
+      "isCompleted": false
+    },
+    {
+      "id": "505",
+      "task": "Изучить основы машинного обучения",
+      "isCompleted": false
+    },
+    {
+      "id": "506",
+      "task": "Прочитать статью о нейросетях",
+      "isCompleted": false
+    },
+    {
+      "id": "507",
+      "task": "Написать скрипт на Python",
+      "isCompleted": false
+    },
+    {
+      "id": "508",
+      "task": "Настроить окружение для разработки",
+      "isCompleted": false
+    },
+    {
+      "id": "509",
+      "task": "Установить необходимые библиотеки",
+      "isCompleted": false
+    },
+    {
+      "id": "510",
+      "task": "Создать виртуальную машину",
+      "isCompleted": false
+    },
+    {
+      "id": "511",
+      "task": "Скачать набор данных для обучения",
+      "isCompleted": false
+    },
+    {
+      "id": "512",
+      "task": "Провести предварительную обработку данных",
+      "isCompleted": false
+    },
+    {
+      "id": "513",
+      "task": "Визуализировать данные",
+      "isCompleted": false
+    },
+    {
+      "id": "514",
+      "task": "Обучить модель на данных",
+      "isCompleted": false
+    },
+    {
+      "id": "515",
+      "task": "Оценить производительность модели",
+      "isCompleted": false
+    },
+    {
+      "id": "516",
+      "task": "Оптимизировать гиперпараметры",
+      "isCompleted": false
+    },
+    {
+      "id": "517",
+      "task": "Провести кросс-валидацию",
+      "isCompleted": false
+    },
+    {
+      "id": "518",
+      "task": "Сохранить обученную модель",
+      "isCompleted": false
+    },
+    {
+      "id": "519",
+      "task": "Загрузить модель и протестировать",
+      "isCompleted": false
+    },
+    {
+      "id": "520",
+      "task": "Создать API для модели",
+      "isCompleted": false
+    },
+    {
+      "id": "521",
+      "task": "Развернуть модель в облако",
+      "isCompleted": false
+    },
+    {
+      "id": "522",
+      "task": "Настроить мониторинг модели",
+      "isCompleted": false
+    },
+    {
+      "id": "523",
+      "task": "Добавить логирование",
+      "isCompleted": false
+    },
+    {
+      "id": "524",
+      "task": "Написать документацию",
+      "isCompleted": false
+    },
+    {
+      "id": "525",
+      "task": "Создать примеры использования",
+      "isCompleted": false
+    },
+    {
+      "id": "526",
+      "task": "Провести тестирование безопасности",
+      "isCompleted": false
+    },
+    {
+      "id": "527",
+      "task": "Оптимизировать память приложения",
+      "isCompleted": false
+    },
+    {
+      "id": "528",
+      "task": "Ускорить время отклика системы",
+      "isCompleted": false
+    },
+    {
+      "id": "529",
+      "task": "Провести нагрузочное тестирование",
+      "isCompleted": false
+    },
+    {
+      "id": "530",
+      "task": "Написать тесты для критических функций",
+      "isCompleted": false
+    },
+    {
+      "id": "531",
+      "task": "Настроить CI/CD конвейер",
+      "isCompleted": false
+    },
+    {
+      "id": "532",
+      "task": "Создать контейнер Docker",
+      "isCompleted": false
+    },
+    {
+      "id": "533",
+      "task": "Настроить оркестрацию контейнеров",
+      "isCompleted": false
+    },
+    {
+      "id": "534",
+      "task": "Создать базу данных",
+      "isCompleted": false
+    },
+    {
+      "id": "535",
+      "task": "Спроектировать схему БД",
+      "isCompleted": false
+    },
+    {
+      "id": "536",
+      "task": "Написать SQL запросы",
+      "isCompleted": false
+    },
+    {
+      "id": "537",
+      "task": "Создать индексы для оптимизации",
+      "isCompleted": false
+    },
+    {
+      "id": "538",
+      "task": "Настроить резервное копирование БД",
+      "isCompleted": false
+    },
+    {
+      "id": "539",
+      "task": "Проверить целостность данных",
+      "isCompleted": false
+    },
+    {
+      "id": "540",
+      "task": "Миграция данных из старой системы",
+      "isCompleted": false
+    },
+    {
+      "id": "541",
+      "task": "Написать скрипт миграции",
+      "isCompleted": false
+    },
+    {
+      "id": "542",
+      "task": "Провести откат данных при ошибке",
+      "isCompleted": false
+    },
+    {
+      "id": "543",
+      "task": "Настроить синхронизацию данных",
+      "isCompleted": false
+    },
+    {
+      "id": "544",
+      "task": "Создать кэш для ускорения",
+      "isCompleted": false
+    },
+    {
+      "id": "545",
+      "task": "Настроить стратегию кэширования",
+      "isCompleted": false
+    },
+    {
+      "id": "546",
+      "task": "Написать обработчик ошибок",
+      "isCompleted": false
+    },
+    {
+      "id": "547",
+      "task": "Реализовать повторные попытки",
+      "isCompleted": false
+    },
+    {
+      "id": "548",
+      "task": "Написать логирование ошибок",
+      "isCompleted": false
+    },
+    {
+      "id": "549",
+      "task": "Создать систему мониторинга",
+      "isCompleted": false
+    },
+    {
+      "id": "550",
+      "task": "Настроить оповещения о проблемах",
+      "isCompleted": false
+    },
+    {
+      "id": "551",
+      "task": "Создать дашборд метрик",
+      "isCompleted": false
+    },
+    {
+      "id": "552",
+      "task": "Настроить сбор метрик",
+      "isCompleted": false
+    },
+    {
+      "id": "553",
+      "task": "Crear graficos de rendimiento",
+      "isCompleted": false
+    },
+    {
+      "id": "554",
+      "task": "Анализ логов приложения",
+      "isCompleted": false
+    },
+    {
+      "id": "555",
+      "task": "Выявить узких мест производительности",
+      "isCompleted": false
+    },
+    {
+      "id": "556",
+      "task": "Оптимизировать алгоритм сортировки",
+      "isCompleted": false
+    },
+    {
+      "id": "557",
+      "task": "Улучшить сложность алгоритма",
+      "isCompleted": false
+    },
+    {
+      "id": "558",
+      "task": "Провести профилирование кода",
+      "isCompleted": false
+    },
+    {
+      "id": "559",
+      "task": "Найти утечки памяти",
+      "isCompleted": false
+    },
+    {
+      "id": "560",
+      "task": "Исправить утечки памяти",
+      "isCompleted": false
+    },
+    {
+      "id": "561",
+      "task": "Оптимизировать использование памяти",
+      "isCompleted": false
+    },
+    {
+      "id": "562",
+      "task": "Сократить размер приложения",
+      "isCompleted": false
+    },
+    {
+      "id": "563",
+      "task": "Удалить неиспользуемый код",
+      "isCompleted": false
+    },
+    {
+      "id": "564",
+      "task": "Рефакторизировать сложные функции",
+      "isCompleted": false
+    },
+    {
+      "id": "565",
+      "task": "Улучшить читаемость кода",
+      "isCompleted": false
+    },
+    {
+      "id": "566",
+      "task": "Добавить комментарии к коду",
+      "isCompleted": false
+    },
+    {
+      "id": "567",
+      "task": "Создать документацию кода",
+      "isCompleted": false
+    },
+    {
+      "id": "568",
+      "task": "Провести code review",
+      "isCompleted": false
+    },
+    {
+      "id": "569",
+      "task": "Применить feedback от review",
+      "isCompleted": false
+    },
+    {
+      "id": "570",
+      "task": "Стандартизировать стиль кода",
+      "isCompleted": false
+    },
+    {
+      "id": "571",
+      "task": "Настроить linter",
+      "isCompleted": false
+    },
+    {
+      "id": "572",
+      "task": "Настроить prettier",
+      "isCompleted": false
+    },
+    {
+      "id": "573",
+      "task": "Создать конфигурацию проекта",
+      "isCompleted": false
+    },
+    {
+      "id": "574",
+      "task": "Настроить переменные окружения",
+      "isCompleted": false
+    },
+    {
+      "id": "575",
+      "task": "Создать файл конфигурации",
+      "isCompleted": false
+    },
+    {
+      "id": "576",
+      "task": "Настроить подключение к БД",
+      "isCompleted": false
+    },
+    {
+      "id": "577",
+      "task": "Настроить подключение к API",
+      "isCompleted": false
+    },
+    {
+      "id": "578",
+      "task": "Настроить аутентификацию",
+      "isCompleted": false
+    },
+    {
+      "id": "579",
+      "task": "Настроить авторизацию",
+      "isCompleted": false
+    },
+    {
+      "id": "580",
+      "task": "Реализовать управление сессиями",
+      "isCompleted": false
+    },
+    {
+      "id": "581",
+      "task": "Реализовать двухфакторную аутентификацию",
+      "isCompleted": false
+    },
+    {
+      "id": "582",
+      "task": "Настроить HTTPS",
+      "isCompleted": false
+    },
+    {
+      "id": "583",
+      "task": "Установить SSL сертификат",
+      "isCompleted": false
+    },
+    {
+      "id": "584",
+      "task": "Настроить CORS",
+      "isCompleted": false
+    },
+    {
+      "id": "585",
+      "task": "Реализовать CSRF защиту",
+      "isCompleted": false
+    },
+    {
+      "id": "586",
+      "task": "Защитить от SQL инъекции",
+      "isCompleted": false
+    },
+    {
+      "id": "587",
+      "task": "Защитить от XSS атак",
+      "isCompleted": false
+    },
+    {
+      "id": "588",
+      "task": "Валидировать входные данные",
+      "isCompleted": false
+    },
+    {
+      "id": "589",
+      "task": "Санитизировать данные",
+      "isCompleted": false
+    },
+    {
+      "id": "590",
+      "task": "Шифровать чувствительные данные",
+      "isCompleted": false
+    },
+    {
+      "id": "591",
+      "task": "Хэшировать пароли",
+      "isCompleted": false
+    },
+    {
+      "id": "592",
+      "task": "Использовать соль при хэшировании",
+      "isCompleted": false
+    },
+    {
+      "id": "593",
+      "task": "Реализовать логирование входов",
+      "isCompleted": false
+    },
+    {
+      "id": "594",
+      "task": "Создать аудит логи",
+      "isCompleted": false
+    },
+    {
+      "id": "595",
+      "task": "Настроить уведомления о подозрительной активности",
+      "isCompleted": false
+    },
+    {
+      "id": "596",
+      "task": "Создать правила блокировки",
+      "isCompleted": false
+    },
+    {
+      "id": "597",
+      "task": "Реализовать rate limiting",
+      "isCompleted": false
+    },
+    {
+      "id": "598",
+      "task": "Защитить от DDoS атак",
+      "isCompleted": false
+    },
+    {
+      "id": "599",
+      "task": "Настроить файерволл",
+      "isCompleted": false
+    },
+    {
+      "id": "600",
+      "task": "Обновить все зависимости",
+      "isCompleted": false
+    },
+    {
+      "id": "601",
+      "task": "Проверить уязвимости в зависимостях",
+      "isCompleted": false
+    },
+    {
+      "id": "602",
+      "task": "Обновить фреймворк",
+      "isCompleted": false
+    },
+    {
+      "id": "603",
+      "task": "Миграция на новую версию",
+      "isCompleted": false
+    },
+    {
+      "id": "604",
+      "task": "Провести регрессионное тестирование",
+      "isCompleted": false
+    },
+    {
+      "id": "605",
+      "task": "Исправить ошибки совместимости",
+      "isCompleted": false
+    },
+    {
+      "id": "606",
+      "task": "Обновить документацию",
+      "isCompleted": false
+    },
+    {
+      "id": "607",
+      "task": "Создать гайд для пользователей",
+      "isCompleted": false
+    },
+    {
+      "id": "608",
+      "task": "Записать видео-туториал",
+      "isCompleted": false
+    },
+    {
+      "id": "609",
+      "task": "Создать FAQ",
+      "isCompleted": false
+    },
+    {
+      "id": "610",
+      "task": "Ответить на вопросы пользователей",
+      "isCompleted": false
+    },
+    {
+      "id": "611",
+      "task": "Собрать feedback от пользователей",
+      "isCompleted": false
+    },
+    {
+      "id": "612",
+      "task": "Анализировать feedback",
+      "isCompleted": false
+    },
+    {
+      "id": "613",
+      "task": "Создать feature request",
+      "isCompleted": false
+    },
+    {
+      "id": "614",
+      "task": "Приоритизировать feature requests",
+      "isCompleted": false
+    },
+    {
+      "id": "615",
+      "task": "Создать roadmap проекта",
+      "isCompleted": false
+    },
+    {
+      "id": "616",
+      "task": "Планировать релиз",
+      "isCompleted": false
+    },
+    {
+      "id": "617",
+      "task": "Подготовить release notes",
+      "isCompleted": false
+    },
+    {
+      "id": "618",
+      "task": "Создать changelog",
+      "isCompleted": false
+    },
+    {
+      "id": "619",
+      "task": "Провести тестирование релиза",
+      "isCompleted": false
+    },
+    {
+      "id": "620",
+      "task": "Развернуть릴리스",
+      "isCompleted": false
+    },
+    {
+      "id": "621",
+      "task": "Мониторить релиз",
+      "isCompleted": false
+    },
+    {
+      "id": "622",
+      "task": "Провести откат если нужно",
+      "isCompleted": false
+    },
+    {
+      "id": "623",
+      "task": "Анонсировать релиз",
+      "isCompleted": false
+    },
+    {
+      "id": "624",
+      "task": "Продвигать новые функции",
+      "isCompleted": false
+    },
+    {
+      "id": "625",
+      "task": "Собрать метрики использования",
+      "isCompleted": false
+    },
+    {
+      "id": "626",
+      "task": "Анализировать метрики использования",
+      "isCompleted": false
+    },
+    {
+      "id": "627",
+      "task": "Создать отчет об использовании",
+      "isCompleted": false
+    },
+    {
+      "id": "628",
+      "task": "Провести встречу со stakeholders",
+      "isCompleted": false
+    },
+    {
+      "id": "629",
+      "task": "Получить одобрение на новые функции",
+      "isCompleted": false
+    },
+    {
+      "id": "630",
+      "task": "Установить приоритеты",
+      "isCompleted": false
+    },
+    {
+      "id": "631",
+      "task": "Организовать спринт",
+      "isCompleted": false
+    },
+    {
+      "id": "632",
+      "task": "Провести planningмитинг",
+      "isCompleted": false
+    },
+    {
+      "id": "633",
+      "task": "Назначить задачи команде",
+      "isCompleted": false
+    },
+    {
+      "id": "634",
+      "task": "Установить deadline",
+      "isCompleted": false
+    },
+    {
+      "id": "635",
+      "task": "Отслеживать прогресс",
+      "isCompleted": false
+    },
+    {
+      "id": "636",
+      "task": "Провести daily standup",
+      "isCompleted": false
+    },
+    {
+      "id": "637",
+      "task": "Решить блокирующие проблемы",
+      "isCompleted": false
+    },
+    {
+      "id": "638",
+      "task": "Помочь коллегам",
+      "isCompleted": false
+    },
+    {
+      "id": "639",
+      "task": "Провести knowledge sharing",
+      "isCompleted": false
+    },
+    {
+      "id": "640",
+      "task": "Составить лучшие практики",
+      "isCompleted": false
+    },
+    {
+      "id": "641",
+      "task": "Создать шаблоны и утилиты",
+      "isCompleted": false
+    },
+    {
+      "id": "642",
+      "task": "Автоматизировать повторяющиеся задачи",
+      "isCompleted": false
+    },
+    {
+      "id": "643",
+      "task": "Создать скрипты для сборки",
+      "isCompleted": false
+    },
+    {
+      "id": "644",
+      "task": "Создать скрипты для развертывания",
+      "isCompleted": false
+    },
+    {
+      "id": "645",
+      "task": "Создать скрипты для тестирования",
+      "isCompleted": false
+    },
+    {
+      "id": "646",
+      "task": "Автоматизировать тесты",
+      "isCompleted": false
+    },
+    {
+      "id": "647",
+      "task": "Запускать тесты при каждом коммите",
+      "isCompleted": false
+    },
+    {
+      "id": "648",
+      "task": "Создать отчеты о тестировании",
+      "isCompleted": false
+    },
+    {
+      "id": "649",
+      "task": "Увеличить покрытие тестами",
+      "isCompleted": false
+    },
+    {
+      "id": "650",
+      "task": "Устранить критические баги",
+      "isCompleted": false
+    },
+    {
+      "id": "651",
+      "task": "Устранить серьезные баги",
+      "isCompleted": false
+    },
+    {
+      "id": "652",
+      "task": "Устранить мелкие баги",
+      "isCompleted": false
+    },
+    {
+      "id": "653",
+      "task": "Зафиксировать баг репорты",
+      "isCompleted": false
+    },
+    {
+      "id": "654",
+      "task": "Воспроизвести баг",
+      "isCompleted": false
+    },
+    {
+      "id": "655",
+      "task": "Найти причину бага",
+      "isCompleted": false
+    },
+    {
+      "id": "656",
+      "task": "Написать тест для бага",
+      "isCompleted": false
+    },
+    {
+      "id": "657",
+      "task": "Исправить баг",
+      "isCompleted": false
+    },
+    {
+      "id": "658",
+      "task": "Проверить исправление",
+      "isCompleted": false
+    },
+    {
+      "id": "659",
+      "task": "Закрыть баг репорт",
+      "isCompleted": false
+    },
+    {
+      "id": "660",
+      "task": "Провести research",
+      "isCompleted": false
+    },
+    {
+      "id": "661",
+      "task": "Создать proof of concept",
+      "isCompleted": false
+    },
+    {
+      "id": "662",
+      "task": "Провести A/B тестирование",
+      "isCompleted": false
+    },
+    {
+      "id": "663",
+      "task": "Анализировать результаты A/B теста",
+      "isCompleted": false
+    },
+    {
+      "id": "664",
+      "task": "Выбрать лучший вариант",
+      "isCompleted": false
+    },
+    {
+      "id": "665",
+      "task": "Развернуть выбранный вариант",
+      "isCompleted": false
+    },
+    {
+      "id": "666",
+      "task": "Мониторить результаты",
+      "isCompleted": false
+    },
+    {
+      "id": "667",
+      "task": "Провести post-mortem анализ",
+      "isCompleted": false
+    },
+    {
+      "id": "668",
+      "task": "Создать пост о уроках",
+      "isCompleted": false
+    },
+    {
+      "id": "669",
+      "task": "Улучшить процесс на основе уроков",
+      "isCompleted": false
+    },
+    {
+      "id": "670",
+      "task": "Создать систему early warning",
+      "isCompleted": false
+    },
+    {
+      "id": "671",
+      "task": "Внедрить чек-листы",
+      "isCompleted": false
+    },
+    {
+      "id": "672",
+      "task": "Провести обучение команды",
+      "isCompleted": false
+    },
+    {
+      "id": "673",
+      "task": "Создать базу знаний",
+      "isCompleted": false
+    },
+    {
+      "id": "674",
+      "task": "Организовать вебинар",
+      "isCompleted": false
+    },
+    {
+      "id": "675",
+      "task": "Записать вебинар",
+      "isCompleted": false
+    },
+    {
+      "id": "676",
+      "task": "Опубликовать вебинар",
+      "isCompleted": false
+    },
+    {
+      "id": "677",
+      "task": "Собрать обратную связь от участников",
+      "isCompleted": false
+    },
+    {
+      "id": "678",
+      "task": "Улучшить материал на основе обратной связи",
+      "isCompleted": false
+    },
+    {
+      "id": "679",
+      "task": "Создать курс по основам",
+      "isCompleted": false
+    },
+    {
+      "id": "680",
+      "task": "Создать продвинутый курс",
+      "isCompleted": false
+    },
+    {
+      "id": "681",
+      "task": "Создать сертификацию",
+      "isCompleted": false
+    },
+    {
+      "id": "682",
+      "task": "Выдавать сертификаты",
+      "isCompleted": false
+    },
+    {
+      "id": "683",
+      "task": "Провести экзамен",
+      "isCompleted": false
+    },
+    {
+      "id": "684",
+      "task": "Проверить ответы экзамена",
+      "isCompleted": false
+    },
+    {
+      "id": "685",
+      "task": "Дать feedback студентам",
+      "isCompleted": false
+    },
+    {
+      "id": "686",
+      "task": "Помочь студентам с самым сложным выучить",
+      "isCompleted": false
+    },
+    {
+      "id": "687",
+      "task": "Провести группу поддержки",
+      "isCompleted": false
+    },
+    {
+      "id": "688",
+      "task": "Организовать на-практику",
+      "isCompleted": false
+    },
+    {
+      "id": "689",
+      "task": "Найти наставников",
+      "isCompleted": false
+    },
+    {
+      "id": "690",
+      "task": "Соединить студентов с наставниками",
+      "isCompleted": false
+    },
+    {
+      "id": "691",
+      "task": "Отслеживать прогресс наставничества",
+      "isCompleted": false
+    },
+    {
+      "id": "692",
+      "task": "Провести встречу наставников",
+      "isCompleted": false
+    },
+    {
+      "id": "693",
+      "task": "Собрать feedback от наставников",
+      "isCompleted": false
+    },
+    {
+      "id": "694",
+      "task": "Улучшить программу наставничества",
+      "isCompleted": false
+    },
+    {
+      "id": "695",
+      "task": "Создать сообщество",
+      "isCompleted": false
+    },
+    {
+      "id": "696",
+      "task": "Развивать сообщество",
+      "isCompleted": false
+    },
+    {
+      "id": "697",
+      "task": "Организовать встречу сообщества",
+      "isCompleted": false
+    },
+    {
+      "id": "698",
+      "task": "Провести конкурс в сообществе",
+      "isCompleted": false
+    },
+    {
+      "id": "699",
+      "task": "Наградить победителей",
+      "isCompleted": false
+    },
+    {
+      "id": "700",
+      "task": "Публиковать новости сообщества",
+      "isCompleted": false
+    },
+    {
+      "id": "701",
+      "task": "Модерировать дискуссии",
+      "isCompleted": false
+    },
+    {
+      "id": "702",
+      "task": "Удалять спам",
+      "isCompleted": false
+    },
+    {
+      "id": "703",
+      "task": "Предупреждать нарушающих правила",
+      "isCompleted": false
+    },
+    {
+      "id": "704",
+      "task": "Заблокировать trolls",
+      "isCompleted": false
+    },
+    {
+      "id": "705",
+      "task": "Создать правила сообщества",
+      "isCompleted": false
+    },
+    {
+      "id": "706",
+      "task": "Объявить правила на странице",
+      "isCompleted": false
+    },
+    {
+      "id": "707",
+      "task": "Обновлять правила при необходимости",
+      "isCompleted": false
+    },
+    {
+      "id": "708",
+      "task": "Провести опрос сообщества",
+      "isCompleted": false
+    },
+    {
+      "id": "709",
+      "task": "Анализировать результаты опроса",
+      "isCompleted": false
+    },
+    {
+      "id": "710",
+      "task": "Внедрить предложения сообщества",
+      "isCompleted": false
+    },
+    {
+      "id": "711",
+      "task": "Сообщить о результатах сообществу",
+      "isCompleted": false
+    },
+    {
+      "id": "712",
+      "task": "Благодарить участников",
+      "isCompleted": false
+    },
+    {
+      "id": "713",
+      "task": "Признать вкладников",
+      "isCompleted": false
+    },
+    {
+      "id": "714",
+      "task": "Создать hall of fame",
+      "isCompleted": false
+    },
+    {
+      "id": "715",
+      "task": "Давать бонусы активным членам",
+      "isCompleted": false
+    },
+    {
+      "id": "716",
+      "task": "Организовать retreat для команды",
+      "isCompleted": false
+    },
+    {
+      "id": "717",
+      "task": "Планировать команду бандинга",
+      "isCompleted": false
+    },
+    {
+      "id": "718",
+      "task": "Организовать спортивное мероприятие",
+      "isCompleted": false
+    },
+    {
+      "id": "719",
+      "task": "Организовать потлак",
+      "isCompleted": false
+    },
+    {
+      "id": "720",
+      "task": "Организовать хакатон",
+      "isCompleted": false
+    },
+    {
+      "id": "721",
+      "task": "Организовать конкурс кода",
+      "isCompleted": false
+    },
+    {
+      "id": "722",
+      "task": "Судить конкурс кода",
+      "isCompleted": false
+    },
+    {
+      "id": "723",
+      "task": "Наградить победителей конкурса",
+      "isCompleted": false
+    },
+    {
+      "id": "724",
+      "task": "Публиковать выигрышные решения",
+      "isCompleted": false
+    },
+    {
+      "id": "725",
+      "task": "Создать задачу для следующего конкурса",
+      "isCompleted": false
+    },
+    {
+      "id": "726",
+      "task": "Продвигать конкурс",
+      "isCompleted": false
+    },
+    {
+      "id": "727",
+      "task": "Собрать участников",
+      "isCompleted": false
+    },
+    {
+      "id": "728",
+      "task": "Провести конкурс",
+      "isCompleted": false
+    },
+    {
+      "id": "729",
+      "task": "Провести судил конкурса",
+      "isCompleted": false
+    },
+    {
+      "id": "730",
+      "task": "Объявить победителя",
+      "isCompleted": false
+    },
+    {
+      "id": "731",
+      "task": "Провести интервью с победителем",
+      "isCompleted": false
+    },
+    {
+      "id": "732",
+      "task": "Публиковать интервью",
+      "isCompleted": false
+    },
+    {
+      "id": "733",
+      "task": "Написать case study",
+      "isCompleted": false
+    },
+    {
+      "id": "734",
+      "task": "Опубликовать case study",
+      "isCompleted": false
+    },
+    {
+      "id": "735",
+      "task": "Создать галерею проектов",
+      "isCompleted": false
+    },
+    {
+      "id": "736",
+      "task": "Добавлять новые проекты в галерею",
+      "isCompleted": false
+    },
+    {
+      "id": "737",
+      "task": "Организовать выставку проектов",
+      "isCompleted": false
+    },
+    {
+      "id": "738",
+      "task": "Провести открытие выставки",
+      "isCompleted": false
+    },
+    {
+      "id": "739",
+      "task": "Привести VIP гостей",
+      "isCompleted": false
+    },
+    {
+      "id": "740",
+      "task": "Сфотографировать выставку",
+      "isCompleted": false
+    },
+    {
+      "id": "741",
+      "task": "Опубликовать фото выставки",
+      "isCompleted": false
+    },
+    {
+      "id": "742",
+      "task": "Написать отзыв о выставке",
+      "isCompleted": false
+    },
+    {
+      "id": "743",
+      "task": "Спросить отзывы посетителей",
+      "isCompleted": false
+    },
+    {
+      "id": "744",
+      "task": "Опубликовать отзывы",
+      "isCompleted": false
+    },
+    {
+      "id": "745",
+      "task": "Спланировать следующую выставку",
+      "isCompleted": false
+    },
+    {
+      "id": "746",
+      "task": "Найти место для выставки",
+      "isCompleted": false
+    },
+    {
+      "id": "747",
+      "task": "Договориться об аренде",
+      "isCompleted": false
+    },
+    {
+      "id": "748",
+      "task": "Подготовить место",
+      "isCompleted": false
+    },
+    {
+      "id": "749",
+      "task": "Установить оборудование",
+      "isCompleted": false
+    },
+    {
+      "id": "750",
+      "task": "Провести техническую проверку",
+      "isCompleted": false
+    },
+    {
+      "id": "751",
+      "task": "Провести репетицию",
+      "isCompleted": false
+    },
+    {
+      "id": "752",
+      "task": "Провести финальную проверку",
+      "isCompleted": false
+    },
+    {
+      "id": "753",
+      "task": "Приветствовать гостей",
+      "isCompleted": false
+    },
+    {
+      "id": "754",
+      "task": "Провести регистрацию",
+      "isCompleted": false
+    },
+    {
+      "id": "755",
+      "task": "Раздать бейджи",
+      "isCompleted": false
+    },
+    {
+      "id": "756",
+      "task": "Показать тур по месту",
+      "isCompleted": false
+    },
+    {
+      "id": "757",
+      "task": "Предложить напитки и закуски",
+      "isCompleted": false
+    },
+    {
+      "id": "758",
+      "task": "Ответить на вопросы посетителей",
+      "isCompleted": false
+    },
+    {
+      "id": "759",
+      "task": "Провести презентацию",
+      "isCompleted": false
+    },
+    {
+      "id": "760",
+      "task": "Провести Q&A сессию",
+      "isCompleted": false
+    },
+    {
+      "id": "761",
+      "task": "Провести нетворкинг",
+      "isCompleted": false
+    },
+    {
+      "id": "762",
+      "task": "Сделать групповое фото",
+      "isCompleted": false
+    },
+    {
+      "id": "763",
+      "task": "Попрощаться с гостями",
+      "isCompleted": false
+    },
+    {
+      "id": "764",
+      "task": "Убрать место",
+      "isCompleted": false
+    },
+    {
+      "id": "765",
+      "task": "Сдать оборудование",
+      "isCompleted": false
+    },
+    {
+      "id": "766",
+      "task": "Отправить спасибо письма",
+      "isCompleted": false
+    },
+    {
+      "id": "767",
+      "task": "Рассчитаться с поставщиками",
+      "isCompleted": false
+    },
+    {
+      "id": "768",
+      "task": "Создать отчет о мероприятии",
+      "isCompleted": false
+    },
+    {
+      "id": "769",
+      "task": "Анализировать эффективность",
+      "isCompleted": false
+    },
+    {
+      "id": "770",
+      "task": "Определить улучшения на следующий раз",
+      "isCompleted": false
+    },
+    {
+      "id": "771",
+      "task": "Создать список узнутой информации",
+      "isCompleted": false
+    },
+    {
+      "id": "772",
+      "task": "Применить уроки",
+      "isCompleted": false
+    },
+    {
+      "id": "773",
+      "task": "Спланировать следующее мероприятие",
+      "isCompleted": false
+    },
+    {
+      "id": "774",
+      "task": "Назначить дату",
+      "isCompleted": false
+    },
+    {
+      "id": "775",
+      "task": "Запросить предложения",
+      "isCompleted": false
+    },
+    {
+      "id": "776",
+      "task": "Выбрать лучшие предложения",
+      "isCompleted": false
+    },
+    {
+      "id": "777",
+      "task": "Начать планирование",
+      "isCompleted": false
+    },
+    {
+      "id": "778",
+      "task": "Создать систему поддержки",
+      "isCompleted": false
+    },
+    {
+      "id": "779",
+      "task": "Развернуть систему поддержки",
+      "isCompleted": false
+    },
+    {
+      "id": "780",
+      "task": "Обучить агентов поддержки",
+      "isCompleted": false
+    },
+    {
+      "id": "781",
+      "task": "Включить систему поддержки",
+      "isCompleted": false
+    },
+    {
+      "id": "782",
+      "task": "Мониторить поддержку",
+      "isCompleted": false
+    },
+    {
+      "id": "783",
+      "task": "Ответить на все вопросы",
+      "isCompleted": false
+    },
+    {
+      "id": "784",
+      "task": "Отследить разрешение проблем",
+      "isCompleted": false
+    },
+    {
+      "id": "785",
+      "task": "Собрать feedback о поддержке",
+      "isCompleted": false
+    },
+    {
+      "id": "786",
+      "task": "Улучшить качество поддержки",
+      "isCompleted": false
+    },
+    {
+      "id": "787",
+      "task": "Создать SLA метрики",
+      "isCompleted": false
+    },
+    {
+      "id": "788",
+      "task": "Отследить SLA метрики",
+      "isCompleted": false
+    },
+    {
+      "id": "789",
+      "task": "Создать план улучшения",
+      "isCompleted": false
+    },
+    {
+      "id": "790",
+      "task": "Внедрить улучшения",
+      "isCompleted": false
+    },
+    {
+      "id": "791",
+      "task": "Измерить результаты улучшений",
+      "isCompleted": false
+    },
+    {
+      "id": "792",
+      "task": "Сообщить результаты",
+      "isCompleted": false
+    },
+    {
+      "id": "793",
+      "task": "Создать новый цикл улучшений",
+      "isCompleted": false
+    },
+    {
+      "id": "794",
+      "task": "Начать этап планирования",
+      "isCompleted": false
+    },
+    {
+      "id": "795",
+      "task": "Определить цели",
+      "isCompleted": false
+    },
+    {
+      "id": "796",
+      "task": "Определить KPIs",
+      "isCompleted": false
+    },
+    {
+      "id": "797",
+      "task": "Создать квартальный план",
+      "isCompleted": false
+    },
+    {
+      "id": "798",
+      "task": "Провести planning meeting",
+      "isCompleted": false
+    },
+    {
+      "id": "799",
+      "task": "Обсудить ограничения и ресурсы",
+      "isCompleted": false
+    },
+    {
+      "id": "800",
+      "task": "Создать бюджет",
+      "isCompleted": false
+    },
+    {
+      "id": "801",
+      "task": "Получить бюджет одобрение",
+      "isCompleted": false
+    },
+    {
+      "id": "802",
+      "task": "Выделить ресурсы",
+      "isCompleted": false
+    },
+    {
+      "id": "803",
+      "task": "Начать выполнение плана",
+      "isCompleted": false
+    },
+    {
+      "id": "804",
+      "task": "Отслеживать выполнение",
+      "isCompleted": false
+    },
+    {
+      "id": "805",
+      "task": "Провести еженедельные check-ins",
+      "isCompleted": false
+    },
+    {
+      "id": "806",
+      "task": "Обсудить прогресс",
+      "isCompleted": false
+    },
+    {
+      "id": "807",
+      "task": "Решить блокеры",
+      "isCompleted": false
+    },
+    {
+      "id": "808",
+      "task": "Переквалифицировать работу",
+      "isCompleted": false
+    },
+    {
+      "id": "809",
+      "task": "Провести месячный обзор",
+      "isCompleted": false
+    },
+    {
+      "id": "810",
+      "task": "Обновить план при необходимости",
+      "isCompleted": false
+    },
+    {
+      "id": "811",
+      "task": "Провести квартальный обзор",
+      "isCompleted": false
+    },
+    {
+      "id": "812",
+      "task": "Измерить достижение целей",
+      "isCompleted": false
+    },
+    {
+      "id": "813",
+      "task": "Анализировать отклонения",
+      "isCompleted": false
+    },
+    {
+      "id": "814",
+      "task": "Создать отчет о квартале",
+      "isCompleted": false
+    },
+    {
+      "id": "815",
+      "task": "Презентовать результаты",
+      "isCompleted": false
+    },
+    {
+      "id": "816",
+      "task": "Получить обратную связь",
+      "isCompleted": false
+    },
+    {
+      "id": "817",
+      "task": "Определить успехи",
+      "isCompleted": false
+    },
+    {
+      "id": "818",
+      "task": "Определить неудачи",
+      "isCompleted": false
+    },
+    {
+      "id": "819",
+      "task": "Извлечь уроки из неудач",
+      "isCompleted": false
+    },
+    {
+      "id": "820",
+      "task": "Создать план улучшения на следующий квартал",
+      "isCompleted": false
+    },
+    {
+      "id": "821",
+      "task": "Начать новый квартальный цикл",
+      "isCompleted": false
+    },
+    {
+      "id": "822",
+      "task": "Завершить архавирование проекта",
+      "isCompleted": false
+    },
+    {
+      "id": "823",
+      "task": "Отправить проект в архив",
+      "isCompleted": false
+    },
+    {
+      "id": "824",
+      "task": "Обновить документацию о завершении",
+      "isCompleted": false
+    },
+    {
+      "id": "825",
+      "task": "Уведомить стейкхолдеров",
+      "isCompleted": false
+    },
+    {
+      "id": "826",
+      "task": "Отпустить ресурсы",
+      "isCompleted": false
+    },
+    {
+      "id": "827",
+      "task": "Закрыть счета и договоры",
+      "isCompleted": false
+    },
+    {
+      "id": "828",
+      "task": "Провести финальный аудит",
+      "isCompleted": false
+    },
+    {
+      "id": "829",
+      "task": "Получить sign-off от стейкхолдеров",
+      "isCompleted": false
+    },
+    {
+      "id": "830",
+      "task": "Создать финальный отчет",
+      "isCompleted": false
+    },
+    {
+      "id": "831",
+      "task": "Опубликовать финальный отчет",
+      "isCompleted": false
+    },
+    {
+      "id": "832",
+      "task": "Провести lessons learned сессию",
+      "isCompleted": false
+    },
+    {
+      "id": "833",
+      "task": "Документировать lessons learned",
+      "isCompleted": false
+    },
+    {
+      "id": "834",
+      "task": "Поделиться lessons learned с организацией",
+      "isCompleted": false
+    },
+    {
+      "id": "835",
+      "task": "Применить lessons learned к новым проектам",
+      "isCompleted": false
+    },
+    {
+      "id": "836",
+      "task": "Провести celebration эвента",
+      "isCompleted": false
+    },
+    {
+      "id": "837",
+      "task": "Поблагодарить команду",
+      "isCompleted": false
+    },
+    {
+      "id": "838",
+      "task": "Признать достижения команды",
+      "isCompleted": false
+    },
+    {
+      "id": "839",
+      "task": "Дать бонусы или признание",
+      "isCompleted": false
+    },
+    {
+      "id": "840",
+      "task": "Предложить развитие карьеры",
+      "isCompleted": false
+    },
+    {
+      "id": "841",
+      "task": "Провести 1-on-1 с командой",
+      "isCompleted": false
+    },
+    {
+      "id": "842",
+      "task": "Обсудить перспективы",
+      "isCompleted": false
+    },
+    {
+      "id": "843",
+      "task": "Поддержать кариьерный рост",
+      "isCompleted": false
+    },
+    {
+      "id": "844",
+      "task": "Переместить на новую роль",
+      "isCompleted": false
+    },
+    {
+      "id": "845",
+      "task": "Обучить на новой роли",
+      "isCompleted": false
+    },
+    {
+      "id": "846",
+      "task": "Мониторить прогресс на новой роли",
+      "isCompleted": false
+    },
+    {
+      "id": "847",
+      "task": "Дать поддержку при необходимости",
+      "isCompleted": false
+    },
+    {
+      "id": "848",
+      "task": "Провести оценку производительности",
+      "isCompleted": false
+    },
+    {
+      "id": "849",
+      "task": "Обсудить результаты оценки",
+      "isCompleted": false
+    },
+    {
+      "id": "850",
+      "task": "Создать план развития",
+      "isCompleted": false
+    },
+    {
+      "id": "851",
+      "task": "Реализовать план развития",
+      "isCompleted": false
+    },
+    {
+      "id": "852",
+      "task": "Отслеживать прогресс развития",
+      "isCompleted": false
+    },
+    {
+      "id": "853",
+      "task": "Провести промежуточную оценку",
+      "isCompleted": false
+    },
+    {
+      "id": "854",
+      "task": "Провести финальную оценку",
+      "isCompleted": false
+    },
+    {
+      "id": "855",
+      "task": "Определить успехи",
+      "isCompleted": false
+    },
+    {
+      "id": "856",
+      "task": "Определить области улучшения",
+      "isCompleted": false
+    },
+    {
+      "id": "857",
+      "task": "Создать новый план development",
+      "isCompleted": false
+    },
+    {
+      "id": "858",
+      "task": "Начать новый цикл развития",
+      "isCompleted": false
+    },
+    {
+      "id": "859",
+      "task": "Провести ежегодный обзор",
+      "isCompleted": false
+    },
+    {
+      "id": "860",
+      "task": "Обсудить ежегодные результаты",
+      "isCompleted": false
+    },
+    {
+      "id": "861",
+      "task": "Определить ежегодные цели на следующий год",
+      "isCompleted": false
+    },
+    {
+      "id": "862",
+      "task": "Создать стратегический план",
+      "isCompleted": false
+    },
+    {
+      "id": "863",
+      "task": "Получить одобрение стратегии",
+      "isCompleted": false
+    },
+    {
+      "id": "864",
+      "task": "Начать выполнение стратегии",
+      "isCompleted": false
+    },
+    {
+      "id": "865",
+      "task": "Отслеживать стратегическое выполнение",
+      "isCompleted": false
+    },
+    {
+      "id": "866",
+      "task": "Провести стратегический обзор",
+      "isCompleted": false
+    },
+    {
+      "id": "867",
+      "task": "Обновить стратегию при необходимости",
+      "isCompleted": false
+    },
+    {
+      "id": "868",
+      "task": "Сообщить об обновлениях стратегии",
+      "isCompleted": false
+    },
+    {
+      "id": "869",
+      "task": "Реализовать изменения стратегии",
+      "isCompleted": false
+    },
+    {
+      "id": "870",
+      "task": "Мониторить результаты изменений",
+      "isCompleted": false
+    },
+    {
+      "id": "871",
+      "task": "Провести assessment стратегии",
+      "isCompleted": false
+    },
+    {
+      "id": "872",
+      "task": "Создать новую стратегию на следующий год",
+      "isCompleted": false
+    },
+    {
+      "id": "873",
+      "task": "Провести стратегическое совещание",
+      "isCompleted": false
+    },
+    {
+      "id": "874",
+      "task": "Определить стратегические приоритеты",
+      "isCompleted": false
+    },
+    {
+      "id": "875",
+      "task": "Создать roadmap на год",
+      "isCompleted": false
+    },
+    {
+      "id": "876",
+      "task": "Коммунсицировать roadmap",
+      "isCompleted": false
+    },
+    {
+      "id": "877",
+      "task": "Выполнять roadmap в соответствии с планом",
+      "isCompleted": false
+    },
+    {
+      "id": "878",
+      "task": "Отслеживать выполнение roadmap",
+      "isCompleted": false
+    },
+    {
+      "id": "879",
+      "task": "Обновлять roadmap при необходимости",
+      "isCompleted": false
+    },
+    {
+      "id": "880",
+      "task": "Сообщать обновления roadmap",
+      "isCompleted": false
+    },
+    {
+      "id": "881",
+      "task": "Провести review roadmap в конце квартала",
+      "isCompleted": false
+    },
+    {
+      "id": "882",
+      "task": "Провести full review roadmap в конце года",
+      "isCompleted": false
+    },
+    {
+      "id": "883",
+      "task": "Создать roadmap на следующий года",
+      "isCompleted": false
+    },
+    {
+      "id": "884",
+      "task": "Начать новый годовой цикл",
+      "isCompleted": false
+    },
+    {
+      "id": "885",
+      "task": "Провести ежегодное планирование",
+      "isCompleted": false
+    },
+    {
+      "id": "886",
+      "task": "Установить ежегодные бюджеты",
+      "isCompleted": false
+    },
+    {
+      "id": "887",
+      "task": "Получить бюджетное одобрение",
+      "isCompleted": false
+    },
+    {
+      "id": "888",
+      "task": "Распределить бюджет по подразделениям",
+      "isCompleted": false
+    },
+    {
+      "id": "889",
+      "task": "Мониторить расходы бюджета",
+      "isCompleted": false
+    },
+    {
+      "id": "890",
+      "task": "Провести budget review",
+      "isCompleted": false
+    },
+    {
+      "id": "891",
+      "task": "Переделить бюджет при необходимости",
+      "isCompleted": false
+    },
+    {
+      "id": "892",
+      "task": "Завершить финансовый год",
+      "isCompleted": false
+    },
+    {
+      "id": "893",
+      "task": "Провести финансовый audit",
+      "isCompleted": false
+    },
+    {
+      "id": "894",
+      "task": "Создать финансовый отчет",
+      "isCompleted": false
+    },
+    {
+      "id": "895",
+      "task": "Опубликовать финансовый отчет",
+      "isCompleted": false
+    },
+    {
+      "id": "896",
+      "task": "Начать новый финансовый год",
+      "isCompleted": false
+    },
+    {
+      "id": "897",
+      "task": "Обновить финансовые записи",
+      "isCompleted": false
+    },
+    {
+      "id": "898",
+      "task": "Проверить финансовые записи",
+      "isCompleted": false
+    },
+    {
+      "id": "899",
+      "task": "Закрыть счета",
+      "isCompleted": false
+    },
+    {
+      "id": "900",
+      "task": "Открыть новые счета",
+      "isCompleted": false
+    },
+    {
+      "id": "901",
+      "task": "Провести инвентаризацию активов",
+      "isCompleted": false
+    },
+    {
+      "id": "902",
+      "task": "Проверить физические активы",
+      "isCompleted": false
+    },
+    {
+      "id": "903",
+      "task": "Обновить реестр активов",
+      "isCompleted": false
+    },
+    {
+      "id": "904",
+      "task": "Провести depreciation расчет",
+      "isCompleted": false
+    },
+    {
+      "id": "905",
+      "task": "Обновить балансовую стоимость",
+      "isCompleted": false
+    },
+    {
+      "id": "906",
+      "task": "Провести налоговый audit",
+      "isCompleted": false
+    },
+    {
+      "id": "907",
+      "task": "Подготовить налоговые документы",
+      "isCompleted": false
+    },
+    {
+      "id": "908",
+      "task": "Подать налоговую декларацию",
+      "isCompleted": false
+    },
+    {
+      "id": "909",
+      "task": "Оплатить налоги",
+      "isCompleted": false
+    },
+    {
+      "id": "910",
+      "task": "Архивировать налоговые документы",
+      "isCompleted": false
+    },
+    {
+      "id": "911",
+      "task": "Провести compliance check",
+      "isCompleted": false
+    },
+    {
+      "id": "912",
+      "task": "Обновить compliance политики",
+      "isCompleted": false
+    },
+    {
+      "id": "913",
+      "task": "Обучить команду compliance",
+      "isCompleted": false
+    },
+    {
+      "id": "914",
+      "task": "Мониторить compliance",
+      "isCompleted": false
+    },
+    {
+      "id": "915",
+      "task": "Провести compliance audit",
+      "isCompleted": false
+    },
+    {
+      "id": "916",
+      "task": "Исправить compliance проблемы",
+      "isCompleted": false
+    },
+    {
+      "id": "917",
+      "task": "Сообщить результаты compliance",
+      "isCompleted": false
+    },
+    {
+      "id": "918",
+      "task": "Обновить compliance план",
+      "isCompleted": false
+    },
+    {
+      "id": "919",
+      "task": "Начать новый compliance цикл",
+      "isCompleted": false
+    },
+    {
+      "id": "920",
+      "task": "Проверить юридические соответствие",
+      "isCompleted": false
+    },
+    {
+      "id": "921",
+      "task": "Обновить юридические договоры",
+      "isCompleted": false
+    },
+    {
+      "id": "922",
+      "task": "Провести юридический audit",
+      "isCompleted": false
+    },
+    {
+      "id": "923",
+      "task": "Обновить юридические политики",
+      "isCompleted": false
+    },
+    {
+      "id": "924",
+      "task": "Обучить команду юридическим требованиям",
+      "isCompleted": false
+    },
+    {
+      "id": "925",
+      "task": "Мониторить юридические требования",
+      "isCompleted": false
+    },
+    {
+      "id": "926",
+      "task": "Провести юридический анализ",
+      "isCompleted": false
+    },
+    {
+      "id": "927",
+      "task": "Решить юридические вопросы",
+      "isCompleted": false
+    },
+    {
+      "id": "928",
+      "task": "Сообщить юридические результаты",
+      "isCompleted": false
+    },
+    {
+      "id": "929",
+      "task": "Создать юридическую документацию",
+      "isCompleted": false
+    },
+    {
+      "id": "930",
+      "task": "Архивировать юридические документы",
+      "isCompleted": false
+    },
+    {
+      "id": "931",
+      "task": "Провести HR audit",
+      "isCompleted": false
+    },
+    {
+      "id": "932",
+      "task": "Обновить HR политики",
+      "isCompleted": false
+    },
+    {
+      "id": "933",
+      "task": "Обучить HR команду",
+      "isCompleted": false
+    },
+    {
+      "id": "934",
+      "task": "Мониторить HR соответствие",
+      "isCompleted": false
+    },
+    {
+      "id": "935",
+      "task": "Провести salary review",
+      "isCompleted": false
+    },
+    {
+      "id": "936",
+      "task": "Определить зарплатные увеличения",
+      "isCompleted": false
+    },
+    {
+      "id": "937",
+      "task": "Применить зарплатные изменения",
+      "isCompleted": false
+    },
+    {
+      "id": "938",
+      "task": "Провести benefits review",
+      "isCompleted": false
+    },
+    {
+      "id": "939",
+      "task": "Обновить benefits",
+      "isCompleted": false
+    },
+    {
+      "id": "940",
+      "task": "Сообщить об обновлении benefits",
+      "isCompleted": false
+    },
+    {
+      "id": "941",
+      "task": "Провести recruitment drive",
+      "isCompleted": false
+    },
+    {
+      "id": "942",
+      "task": "Нанять новых сотрудников",
+      "isCompleted": false
+    },
+    {
+      "id": "943",
+      "task": "Провести onboarding новых сотрудников",
+      "isCompleted": false
+    },
+    {
+      "id": "944",
+      "task": "Обучить новых сотрудников",
+      "isCompleted": false
+    },
+    {
+      "id": "945",
+      "task": "Мониторить интеграцию новых сотрудников",
+      "isCompleted": false
+    },
+    {
+      "id": "946",
+      "task": "Провести retention программу",
+      "isCompleted": false
+    },
+    {
+      "id": "947",
+      "task": "Улучшить employee engagement",
+      "isCompleted": false
+    },
+    {
+      "id": "948",
+      "task": "Провести employee satisfaction survey",
+      "isCompleted": false
+    },
+    {
+      "id": "949",
+      "task": "Анализировать results survey",
+      "isCompleted": false
+    },
+    {
+      "id": "950",
+      "task": "Создать план улучшения workplace",
+      "isCompleted": false
+    },
+    {
+      "id": "951",
+      "task": "Реализовать улучшения workplace",
+      "isCompleted": false
+    },
+    {
+      "id": "952",
+      "task": "Мониторить улучшения workplace",
+      "isCompleted": false
+    },
+    {
+      "id": "953",
+      "task": "Провести sustainability audit",
+      "isCompleted": false
+    },
+    {
+      "id": "954",
+      "task": "Обновить sustainability политики",
+      "isCompleted": false
+    },
+    {
+      "id": "955",
+      "task": "Реализовать sustainability инициативы",
+      "isCompleted": false
+    },
+    {
+      "id": "956",
+      "task": "Мониторить sustainability результаты",
+      "isCompleted": false
+    },
+    {
+      "id": "957",
+      "task": "Сообщить sustainability результаты",
+      "isCompleted": false
+    },
+    {
+      "id": "958",
+      "task": "Провести diversity audit",
+      "isCompleted": false
+    },
+    {
+      "id": "959",
+      "task": "Обновить diversity политики",
+      "isCompleted": false
+    },
+    {
+      "id": "960",
+      "task": "Реализовать inclusion инициативы",
+      "isCompleted": false
+    },
+    {
+      "id": "961",
+      "task": "Мониторить inclusion результаты",
+      "isCompleted": false
+    },
+    {
+      "id": "962",
+      "task": "Сообщить inclusion результаты",
+      "isCompleted": false
+    },
+    {
+      "id": "963",
+      "task": "Провести ethics training",
+      "isCompleted": false
+    },
+    {
+      "id": "964",
+      "task": "Обновить ethics политики",
+      "isCompleted": false
+    },
+    {
+      "id": "965",
+      "task": "Мониторить ethics соответствие",
+      "isCompleted": false
+    },
+    {
+      "id": "966",
+      "task": "Сообщить ethics результаты",
+      "isCompleted": false
+    },
+    {
+      "id": "967",
+      "task": "Провести risk assessment",
+      "isCompleted": false
+    },
+    {
+      "id": "968",
+      "task": "Идентифицировать риски",
+      "isCompleted": false
+    },
+    {
+      "id": "969",
+      "task": "Оценить риски",
+      "isCompleted": false
+    },
+    {
+      "id": "970",
+      "task": "Создать risk mitigation план",
+      "isCompleted": false
+    },
+    {
+      "id": "971",
+      "task": "Реализовать risk mitigation",
+      "isCompleted": false
+    },
+    {
+      "id": "972",
+      "task": "Мониторить risk mitigation",
+      "isCompleted": false
+    },
+    {
+      "id": "973",
+      "task": "Провести risk review",
+      "isCompleted": false
+    },
+    {
+      "id": "974",
+      "task": "Обновить risk матрицу",
+      "isCompleted": false
+    },
+    {
+      "id": "975",
+      "task": "Провести crisis management training",
+      "isCompleted": false
+    },
+    {
+      "id": "976",
+      "task": "Создать crisis management план",
+      "isCompleted": false
+    },
+    {
+      "id": "977",
+      "task": "Провести crisis management drill",
+      "isCompleted": false
+    },
+    {
+      "id": "978",
+      "task": "Обновить crisis management план",
+      "isCompleted": false
+    },
+    {
+      "id": "979",
+      "task": "Координировать кризисный ответ",
+      "isCompleted": false
+    },
+    {
+      "id": "980",
+      "task": "Сообщить о кризисе",
+      "isCompleted": false
+    },
+    {
+      "id": "981",
+      "task": "Управлять public relations",
+      "isCompleted": false
+    },
+    {
+      "id": "982",
+      "task": "Нанять PR агентство",
+      "isCompleted": false
+    },
+    {
+      "id": "983",
+      "task": "Разработать PR стратегия",
+      "isCompleted": false
+    },
+    {
+      "id": "984",
+      "task": "Реализовать PR кампания",
+      "isCompleted": false
+    },
+    {
+      "id": "985",
+      "task": "Мониторить PR результаты",
+      "isCompleted": false
+    },
+    {
+      "id": "986",
+      "task": "Сообщить PR результаты",
+      "isCompleted": false
+    },
+    {
+      "id": "987",
+      "task": "Управлять медиа отношениями",
+      "isCompleted": false
+    },
+    {
+      "id": "988",
+      "task": "Поддерживать отношения с журналистами",
+      "isCompleted": false
+    },
+    {
+      "id": "989",
+      "task": "Создать press release",
+      "isCompleted": false
+    },
+    {
+      "id": "990",
+      "task": "Распространить press release",
+      "isCompleted": false
+    },
+    {
+      "id": "991",
+      "task": "Мониторить press coverage",
+      "isCompleted": false
+    },
+    {
+      "id": "992",
+      "task": "Ответить на media inquiries",
+      "isCompleted": false
+    },
+    {
+      "id": "993",
+      "task": "Провести media training",
+      "isCompleted": false
+    },
+    {
+      "id": "994",
+      "task": "Провести press conference",
+      "isCompleted": false
+    },
+    {
+      "id": "995",
+      "task": "Ответить на media вопросы",
+      "isCompleted": false
+    },
+    {
+      "id": "996",
+      "task": "Управлять кризисной коммуникацией",
+      "isCompleted": false
+    },
+    {
+      "id": "997",
+      "task": "Создать коммуникационный план",
+      "isCompleted": false
+    },
+    {
+      "id": "998",
+      "task": "Реализовать коммуникационный план",
+      "isCompleted": false
+    },
+    {
+      "id": "999",
+      "task": "Мониторить коммуникационные результаты",
+      "isCompleted": false
+    },
+    {
+      "id": "1000",
+      "task": "Сообщить коммуникационные результаты",
+      "isCompleted": false
+    },
+    {
+      "id": "1001",
+      "task": "Провести финальную систематизацию данных",
+      "isCompleted": false
+    },
+    {
+      "id": "1002",
+      "task": "Проверить целостность всех записей",
+      "isCompleted": false
+    },
+    {
+      "id": "1003",
+      "task": "Создать резервную копию базы данных",
+      "isCompleted": false
+    },
+    {
+      "id": "1004",
+      "task": "Зашифровать критические данные",
+      "isCompleted": false
+    },
+    {
+      "id": "1005",
+      "task": "Провести финальный тест приложения",
+      "isCompleted": false
+    }
+  ]
+}

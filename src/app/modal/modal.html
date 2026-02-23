@@ -1,0 +1,7 @@
+<div class="commentWrapper">
+    <textarea class="comment" type="text" [formControl]="commentControl" placeholder="Введите комментарий..."> </textarea>
+</div>
+<div class="buttons-wrapper">
+  <button (click)="close()">Отменить</button>
+  <button (click)="close(commentControl.value)">Сохранить</button>
+</div>
