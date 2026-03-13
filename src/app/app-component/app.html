@@ -1,7 +1,20 @@
 <main class="todo-page">
   <section class="todo-card">
-    <header class="todo-card__header">
-      <h1>Список задач</h1>
+    @if(isShow) {
+      <test-compt (click)="changeTestComptData()" (dataChanged)="setChangedData($event)" [data]="testComptData">
+        <div>
+          test
+        </div>
+      </test-compt>
+    }
+    
+    <app-clock (click)="toggleShowStatus()" />
+
+    <div>
+      <p >Данные из дочернего компонента: {{ outputData }}</p>
+    </div>
+    <header class="todo-card__header" >
+      <h1 [openCommentModal]="3">Список задач </h1 >
       <p>Управляйте задачами через REST API</p>
     </header>
 
@@ -27,6 +40,7 @@
       <div class="todo-controls__group">
         <label class="todo-label" for="filter-task-input">Поиск по задаче</label>
         <input
+          *ngxIf="isLoading()"
           id="filter-task-input"
           type="text"
           class="todo-input"
@@ -59,14 +73,14 @@
             <input
               type="text"
               class="todo-item__input"
-              [value]="getTaskTextValue(task)"
+              [value]="getTaskTextValue(task) | ngxUpperCase"
               [readonly]="!isEditing(task.id)"
               [disabled]="isTaskBusy(task.id)"
               (input)="updateEditTaskName($any($event.target).value)"
               [class.todo-item__input--readonly]="!isEditing(task.id)"
             />
 
-            <button mat-raised-button (click)="openCommentsModal(task.id)">Комментарий</button>
+            <button mat-raised-button [openCommentModal]="task.id">Комментарий</button>
 
             <div class="todo-item__actions">
               @if (isEditing(task.id)) {
@@ -119,7 +133,7 @@
 @if (taskToDelete()) {
   <div class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="delete-modal-title">
     <div class="modal-window">
-      <h2 id="delete-modal-title">Удалить задачу?</h2>
+      <h2 id="delete-modal-title">Удалить задачу?</h2> 
       <p>Вы уверены, что хотите удалить задачу <strong>{{ taskToDelete()!.task }}</strong>?</p>
       <div class="modal-window__actions">
         <button class="todo-button" (click)="closeDeleteModal()">Отмена</button>
