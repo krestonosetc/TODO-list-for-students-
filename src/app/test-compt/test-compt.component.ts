@@ -8,7 +8,7 @@ import { TaskService } from '@app/services/task.service';
   standalone: true,
 })
 export class TestComptComponent implements OnChanges, OnInit, DoCheck, AfterContentInit, AfterContentChecked, AfterViewInit, AfterViewChecked, OnDestroy {
-  public data = input<{value: string} | null>(null);
+  public data = input<{value: string} | null>();
   public changeDetectionRef = inject(ChangeDetectorRef);
 
   public readonly taskService = inject(TaskService);

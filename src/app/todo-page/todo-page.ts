@@ -1,0 +1,135 @@
+import { ChangeDetectionStrategy, Component, DestroyRef, inject, OnInit } from '@angular/core';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { FormControl, FormsModule, ReactiveFormsModule } from '@angular/forms';
+import { MatButtonModule } from '@angular/material/button';
+import { Clock } from '@app/clock/clock';
+import type { Task } from '@app/interfaces/task.interface';
+import { NgxUpperCasePipe } from '@app/ngx-uper-case-pipe';
+import { NgxIf } from '@app/open';
+import { OpenCommentModal } from '@app/open-comment-modal';
+import { TaskService } from '@app/services/task.service';
+import { TestComptComponent } from '@app/test-compt/test-compt.component';
+import { debounceTime, distinctUntilChanged, tap } from 'rxjs';
+
+@Component({
+  selector: 'app-todo-page',
+  standalone: true,
+  imports: [Clock, ReactiveFormsModule, TestComptComponent, FormsModule, MatButtonModule, NgxIf, OpenCommentModal, NgxUpperCasePipe],
+  templateUrl: './todo-page.html',
+  styleUrl: './todo-page.scss',
+  changeDetection: ChangeDetectionStrategy.Default
+})
+export class TodoPage implements OnInit {
+  private readonly taskService = inject(TaskService);
+  private readonly destroyRef = inject(DestroyRef);
+
+  protected readonly tasks = this.taskService.tasks;
+  protected readonly isLoading = this.taskService.isLoading;
+  protected readonly errorMessage = this.taskService.errorMessage;
+  protected readonly isCreatingTask = this.taskService.isCreatingTask;
+  protected readonly filterQuery = this.taskService.filterQuery;
+  protected readonly newTaskName = this.taskService.newTaskName;
+  protected readonly editingTaskId = this.taskService.editingTaskId;
+  protected readonly editingDraft = this.taskService.editingDraft;
+  protected readonly taskToDelete = this.taskService.taskToDelete;
+  protected readonly busyTaskIds = this.taskService.busyTaskIds;
+  protected readonly filteredTasks = this.taskService.filteredTasks;
+  public readonly TEST = 'teasdasdst';
+
+  public isShow = true;
+  public testComptData: { value: string } | null = null;
+  public readonly formControlQuery = new FormControl(this.filterQuery());
+  public clickCounter = 0;
+  public outputData = 'sadada';
+
+  public ngOnInit(): void {
+    this.taskService.loadTasks();
+    this.startUpdateFilter();
+    this.testComptData = { value: 'TEST TEST ' };
+  }
+
+  public toggleShowStatus(): void {
+    this.isShow = !this.isShow;
+  }
+
+  public setChangedData(value: string): void {
+    console.log('setChangedData', value);
+    this.outputData = value;
+  }
+
+  public changeTestComptData(): void {
+    this.clickCounter++;
+    this.testComptData = this.clickCounter % 2 === 0 ? { value: 'CHECK EVEN CLICK' } : { value: 'CHECK ODD CLICK' };
+  }
+
+  protected startUpdateFilter(): void {
+    this.formControlQuery.valueChanges
+      .pipe(
+        debounceTime(600),
+        distinctUntilChanged(),
+        tap((value: string | null) => this.taskService.updateFilter(value ?? '')),
+        takeUntilDestroyed(this.destroyRef)
+      )
+      .subscribe();
+  }
+
+  protected updateNewTaskName(value: string): void {
+    this.taskService.updateNewTaskName(value);
+  }
+
+  protected isEditing(taskId: number): boolean {
+    return this.taskService.isEditing(taskId);
+  }
+
+  protected isTaskBusy(taskId: number): boolean {
+    return this.taskService.isTaskBusy(taskId);
+  }
+
+  protected getTaskTextValue(task: Task): string {
+    return this.taskService.getTaskTextValue(task);
+  }
+
+  protected getTaskCompletedValue(task: Task): boolean {
+    return this.taskService.getTaskCompletedValue(task);
+  }
+
+  protected startEditTask(task: Task): void {
+    this.taskService.startEditTask(task);
+  }
+
+  protected updateEditTaskName(value: string): void {
+    this.taskService.updateEditTaskName(value);
+  }
+
+  protected updateEditTaskStatus(value: boolean): void {
+    this.taskService.updateEditTaskStatus(value);
+  }
+
+  protected cancelEditTask(): void {
+    this.taskService.cancelEditTask();
+  }
+
+  protected saveEditedTask(task: Task): void {
+    this.taskService.saveEditedTask(task);
+  }
+
+  protected createTask(): void {
+    this.taskService.createTask();
+  }
+
+  protected askDeleteTask(task: Task): void {
+    this.taskService.askDeleteTask(task);
+  }
+
+  protected closeDeleteModal(): void {
+    this.taskService.closeDeleteModal();
+  }
+
+  protected confirmDeleteTask(): void {
+    this.taskService.confirmDeleteTask();
+  }
+
+  protected toggleTaskStatus(task: Task, completed: boolean): void {
+    this.taskService.toggleTaskStatus(task, completed);
+  }
+}

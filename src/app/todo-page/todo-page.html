@@ -1,0 +1,144 @@
+<main class="todo-page">
+  <section class="todo-card">
+    @if(isShow) {
+      <test-compt (click)="changeTestComptData()" (dataChanged)="setChangedData($event)" [data]="testComptData">
+        <div>
+          test
+        </div>
+      </test-compt>
+    }
+    
+    <app-clock (click)="toggleShowStatus()" />
+
+    <div>
+      <p >Данные из дочернего компонента: {{ outputData }}</p>
+    </div>
+    <header class="todo-card__header" >
+      <h1 [openCommentModal]="3">Список задач </h1 >
+      <p>Управляйте задачами через REST API</p>
+    </header>
+
+    <div class="todo-controls">
+      <div class="todo-controls__group">
+        <label class="todo-label" for="new-task-input">Введите название задачи</label>
+        <div class="todo-controls__row">
+          <input
+            id="new-task-input"
+            type="text"
+            class="todo-input"
+            [ngModel]="newTaskName()"
+            (ngModelChange)="updateNewTaskName($event)"
+            [disabled]="isCreatingTask()"
+            placeholder="Например: Подготовить отчет"
+          />
+          <button class="todo-button todo-button--primary" (click)="createTask()" [disabled]="isCreatingTask()">
+            Добавить задачу
+          </button>
+        </div>
+      </div>
+
+      <div class="todo-controls__group">
+        <label class="todo-label" for="filter-task-input">Поиск по задаче</label>
+        <input
+          *ngxIf="isLoading()"
+          id="filter-task-input"
+          type="text"
+          class="todo-input"
+          [formControl]="formControlQuery"
+          placeholder="Начните вводить текст..."
+        />
+      </div>
+    </div>
+
+    @if (errorMessage()) {
+      <p class="todo-error">{{ errorMessage() }}</p>
+    }
+
+    @if (isLoading()) {
+      <p class="todo-state">Загрузка задач...</p>
+    } @else if (!filteredTasks().length) {
+      <p class="todo-state">Нет данных</p>
+    } @else {
+      <ul class="todo-list">
+        @for (task of filteredTasks(); track task.id) {
+          <li class="todo-item" [class.todo-item--busy]="isTaskBusy(task.id)">
+            <input
+              type="checkbox"
+              [checked]="getTaskCompletedValue(task)"
+              [disabled]="isTaskBusy(task.id)"
+              (change)="toggleTaskStatus(task, $any($event.target).checked)"
+              aria-label="Статус задачи"
+            />
+
+            <input
+              type="text"
+              class="todo-item__input"
+              [value]="getTaskTextValue(task) | ngxUpperCase"
+              [readonly]="!isEditing(task.id)"
+              [disabled]="isTaskBusy(task.id)"
+              (input)="updateEditTaskName($any($event.target).value)"
+              [class.todo-item__input--readonly]="!isEditing(task.id)"
+            />
+
+            <button mat-raised-button [openCommentModal]="task.id">Комментарий</button>
+
+            <div class="todo-item__actions">
+              @if (isEditing(task.id)) {
+                <button
+                  class="todo-icon-button"
+                  [disabled]="isTaskBusy(task.id)"
+                  (click)="saveEditedTask(task)"
+                  aria-label="Подтвердить редактирование"
+                  title="Сохранить"
+                >
+                  ✓
+                </button>
+                <button
+                  class="todo-icon-button"
+                  [disabled]="isTaskBusy(task.id)"
+                  (click)="cancelEditTask()"
+                  aria-label="Отменить редактирование"
+                  title="Отменить"
+                >
+                  ✕
+                </button>
+              } @else {
+                <button
+                  class="todo-icon-button"
+                  [disabled]="isTaskBusy(task.id)"
+                  (click)="startEditTask(task)"
+                  aria-label="Редактировать задачу"
+                  title="Редактировать"
+                >
+                  ✎
+                </button>
+                <button
+                  class="todo-icon-button todo-icon-button--danger"
+                  [disabled]="isTaskBusy(task.id)"
+                  (click)="askDeleteTask(task)"
+                  aria-label="Удалить задачу"
+                  title="Удалить"
+                >
+                  🗑
+                </button>
+              }
+            </div>
+          </li>
+        }
+      </ul>
+    }
+  </section>
+</main>
+
+@if (taskToDelete()) {
+  <div class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="delete-modal-title">
+    <div class="modal-window">
+      <h2 id="delete-modal-title">Удалить задачу?</h2> 
+      <p>Вы уверены, что хотите удалить задачу <strong>{{ taskToDelete()!.task }}</strong>?</p>
+      <div class="modal-window__actions">
+        <button class="todo-button" (click)="closeDeleteModal()">Отмена</button>
+        <button class="todo-button todo-button--danger" (click)="confirmDeleteTask()">ОК</button>
+      </div>
+    </div>
+  </div>
+}

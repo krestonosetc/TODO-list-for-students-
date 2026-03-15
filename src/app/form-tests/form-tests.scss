@@ -1,0 +1,122 @@
+﻿@use '../../../styles/variables.scss' as *;
+
+.form-tests-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+  border: 1px solid $border-color;
+  border-radius: 12px;
+  background: $modal-background-color;
+}
+
+
+.reactive-wrapper {
+      background: #ffc0cb87;
+}
+
+.form-tests-page h1 {
+  margin: 0;
+  color: $text-color;
+}
+
+.form-tests-page p {
+  margin: 8px 0 0;
+  color: $inactive-text-color;
+}
+
+.form-tests {
+  margin-top: 20px;
+  display: grid;
+  gap: 10px;
+}
+
+.form-tests__label {
+  color: $text-color;
+  font-weight: 600;
+}
+
+.form-tests__label--inline {
+  margin: 0;
+}
+
+.form-tests__input {
+  width: 100%;
+  min-height: 40px;
+  border: 1px solid $border-color;
+  border-radius: 8px;
+  padding: 0 12px;
+  color: $text-color;
+  background: $modal-background-color;
+}
+
+.form-tests__input:focus-visible {
+  outline: 1px solid $main-color;
+}
+
+.form-tests__emails {
+  display: grid;
+  gap: 8px;
+}
+
+.form-tests__emails-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.form-tests__email-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+}
+
+.form-tests__action,
+.form-tests__remove {
+  height: 40px;
+  border-radius: 8px;
+  border: 1px solid $border-color;
+  background: $modal-background-color;
+  color: $text-color;
+  cursor: pointer;
+  padding: 0 12px;
+}
+
+.form-tests__remove {
+  border-color: #b52323;
+  color: #b52323;
+}
+
+.form-tests__submit {
+  margin-top: 8px;
+  height: 40px;
+  border: 1px solid $main-color;
+  border-radius: 8px;
+  background: $main-color;
+  color: $secondary-text-color;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.form-tests__submit:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.form-tests__hint {
+  margin: 0;
+  color: $inactive-text-color;
+  font-size: 13px;
+}
+
+.form-tests__error {
+  margin: 0;
+  color: #b52323;
+  font-size: 13px;
+}
+
+@media (max-width: 720px) {
+  .form-tests__email-row {
+    grid-template-columns: 1fr;
+  }
+}

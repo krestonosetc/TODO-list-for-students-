@@ -1,12 +1,13 @@
 import { TestBed } from '@angular/core/testing';
-import { provideHttpClientTesting } from '@angular/common/http/testing';
+import { provideRouter, withDisabledInitialNavigation } from '@angular/router';
+import { routes } from '../app.routes';
 import { App } from './app';
 
 describe('App', () => {
   beforeEach(async () => {
     await TestBed.configureTestingModule({
       imports: [App],
-      providers: [provideHttpClientTesting()]
+      providers: [provideRouter(routes, withDisabledInitialNavigation())]
     }).compileComponents();
   });
 
@@ -16,10 +17,12 @@ describe('App', () => {
     expect(app).toBeTruthy();
   });
 
-  it('should render page title', async () => {
+  it('should render navigation links', () => {
     const fixture = TestBed.createComponent(App);
-    await fixture.whenStable();
+    fixture.detectChanges();
+
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Список задач');
+    expect(compiled.textContent).toContain('todo');
+    expect(compiled.textContent).toContain('form-tests');
   });
 });

@@ -1,0 +1,86 @@
+﻿// TEMPLATE DRIVEN FORM
+<input type="text" name="firstName" [ngModel]="test" (ngModelChange)="templateInputLog($event)" required placeholder="Введите имя" />
+
+<br/>
+<br/>
+<br/>
+
+<div class="reactive-wrapper">
+  // REBUILD TEMPLATE DRIVEN FORM TO REACTIVE FORM
+  <input [formControl]="formControlTest" type="text" name="firstName" required placeholder="Введите имя" />
+</div>
+
+// REACTIVE FORM
+<section class="form-tests-page">
+  <h1>Form tests</h1>
+  <p>Форма для проверки полей и выбора задач из todo-списка.</p>
+
+  <form class="form-tests" [formGroup]="form" (ngSubmit)="submit()" novalidate>
+    <label class="form-tests__label" for="first-name">Имя *</label>
+    <input
+      id="first-name"
+      class="form-tests__input"
+      type="text"
+      formControlName="firstName"
+      placeholder="Введите имя"
+    />
+    @if (isFirstNameInvalid()) {
+      <p class="form-tests__error">Поле «Имя» обязательно для заполнения.</p>
+    }
+
+    <label class="form-tests__label" for="last-name">Фамилия</label>
+    <input
+      id="last-name"
+      class="form-tests__input"
+      type="text"
+      formControlName="lastName"
+      placeholder="Введите фамилию"
+    />
+
+    <label class="form-tests__label" for="todo-task">Задача из todo-списка</label>
+    <select id="todo-task" class="form-tests__input" formControlName="taskId">
+      <option value="">Не выбрано</option>
+      @for (task of tasks(); track task.id) {
+        <option [value]="task.id">{{ getTodoOptionLabel(task) }}</option>
+      }
+    </select>
+    @if (isLoading()) {
+      <p class="form-tests__hint">Загрузка задач...</p>
+    }
+    @if (!isLoading() && !tasks().length) {
+      <p class="form-tests__hint">Список задач пуст.</p>
+    }
+    @if (errorMessage()) {
+      <p class="form-tests__error">{{ errorMessage() }}</p>
+    }
+
+    <div class="form-tests__emails" formArrayName="emails">
+      <div class="form-tests__emails-header">
+        <p class="form-tests__label form-tests__label--inline">Электронные почты</p>
+        <button type="button" class="form-tests__action" (click)="addEmail()">Добавить email</button>
+      </div>
+
+      @for (emailControl of emails.controls; track $index; let i = $index) {
+        <div class="form-tests__email-row">
+          <input
+            class="form-tests__input"
+            type="email"
+            [formControlName]="i"
+            [placeholder]="'email #' + (i + 1) + ' (name@example.com)'"
+          />
+          <button type="button" class="form-tests__remove" (click)="removeEmail(i)">Удалить</button>
+        </div>
+
+        @if (isEmailInvalid(i)) {
+          <p class="form-tests__error">Email обязателен и должен быть корректным.</p>
+        }
+      }
+
+      @if (!emails.length) {
+        <p class="form-tests__hint">Добавьте email, если нужно отправлять нескольким адресатам.</p>
+      }
+    </div>
+
+    <button type="submit" class="form-tests__submit" [disabled]="form.invalid">Отправить</button>
+  </form>
+</section>
