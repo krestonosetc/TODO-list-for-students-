@@ -25,6 +25,8 @@ export class FormTestsPage implements OnInit {
   // FormControl - для одного поля формы (селект, инпут, чекбокс)
   // FormGroup - для группы полей формы (форма в целом, группа чекбоксов)
   // FormArray - для массива полей формы (список инпутов для ввода email-ов)
+
+  // Изменение 1
   
   protected readonly form = this.fb.nonNullable.group({
     firstName: ['', Validators.required],
