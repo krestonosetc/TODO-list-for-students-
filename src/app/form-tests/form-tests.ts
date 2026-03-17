@@ -1,7 +1,10 @@
 ﻿import { ChangeDetectionStrategy, Component, inject, OnInit } from '@angular/core';
-import { FormArray, FormBuilder, FormControl, FormsModule, NgModel, ReactiveFormsModule, Validators } from '@angular/forms';
+import { FormArray, FormBuilder, FormControl, FormGroup, FormsModule, NgModel, ReactiveFormsModule, Validators } from '@angular/forms';
 import type { Task } from '@app/interfaces/task.interface';
 import { TaskService } from '@app/services/task.service';
+
+
+
 
 @Component({
   selector: 'app-form-tests-page',
@@ -12,41 +15,62 @@ import { TaskService } from '@app/services/task.service';
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class FormTestsPage implements OnInit {
-  private readonly fb = inject(FormBuilder);
   private readonly taskService = inject(TaskService);
   public test = 'asdasd';
 
   protected readonly tasks = this.taskService.tasks;
   protected readonly isLoading = this.taskService.isLoading;
   protected readonly errorMessage = this.taskService.errorMessage;
+  
 
   public readonly formControlTest = new FormControl<string | null>('REACTIVE FORM HI');
+
+
+  public users = [
+    {
+      id: 'asdas',
+      name: 'asdasd'
+    },
+    {
+      id: 'asdas',
+      name: 'asdasd'
+    },
+    {
+      id: 'asdas',
+      name: 'asdasd'
+    },
+    {
+      id: 'asdas',
+      name: 'asdasd'
+    }
+  ]
+
+  public get email(): FormArray<FormControl<string>> {
+    return this.form.controls.email;
+  }
+
+  
+  public readonly form = new FormGroup({
+    name: new FormControl<string>('', {
+      validators: [Validators.minLength(3), Validators.maxLength(20), Validators.required],
+      nonNullable: true
+  }),
+    email: new FormArray<FormControl<string>>([], [Validators.email, Validators.required]),
+    taskId: new FormControl<string>('', [Validators.required]),
+    comment: new FormControl<string>('', [Validators.minLength(10), Validators.maxLength(300)]),
+  })
+
+// 1) Описать структуры - классами форм
+// 2) Сверстать форму в шаблоне
+// 3) Связать классы форм с шаблоном
 
   // FormControl - для одного поля формы (селект, инпут, чекбокс)
   // FormGroup - для группы полей формы (форма в целом, группа чекбоксов)
   // FormArray - для массива полей формы (список инпутов для ввода email-ов)
-
-  // Изменение 1
-  // Изменение 2
-  // Изменение 3
-  // Изменение 4
-  // Изменение 5
-  // Изменение 6
-  // начало фичи + доработка + доработка еще одна
   
-  protected readonly form = this.fb.nonNullable.group({
-    firstName: ['', Validators.required],
-    lastName: [''],
-    taskId: [''],
-    emails: this.fb.array<FormControl<string>>([this.createEmailControl()])
-  });
-
-  protected get emails(): FormArray<FormControl<string>> {
-    return this.form.controls.emails;
-  }
 
   public ngOnInit(): void {
-    console.log(this.formControlTest);
+    console.log(this.formControlTest, this.form);
     if (!this.tasks().length) {
       this.taskService.loadTasks();
     }
@@ -61,51 +85,29 @@ export class FormTestsPage implements OnInit {
     }, 1000);
   }
 
+
+  public submit(): void {
+    console.log(this.form.value)
+  }
+
+  public addEmail(): void {
+    this.email.push(new FormControl('', {
+      validators: [Validators.email, Validators.required],
+      nonNullable: true
+    }));
+  }
+
+  public removeEmail(index: number): void {
+    this.email.removeAt(index);
+  }
+
   public templateInputLog($event: string): void {
     console.log('templateInputLog', $event);
-  }
-
-  protected submit(): void {
-    if (this.form.invalid) {
-      this.form.markAllAsTouched();
-      return;
-    }
-
-    window.alert(JSON.stringify(this.form.getRawValue(), null, 2));
-  }
-
-  protected isFirstNameInvalid(): boolean {
-    const control = this.form.controls.firstName;
-    return control.invalid && (control.touched || control.dirty);
-  }
-
-  protected isEmailInvalid(index: number): boolean {
-    const control = this.emails.at(index);
-    if (!control) {
-      return false;
-    }
-
-    return control.invalid && (control.touched || control.dirty);
-  }
-
-  protected addEmail(): void {
-    this.emails.push(this.createEmailControl());
-  }
-
-  protected removeEmail(index: number): void {
-    if (index < 0 || index >= this.emails.length) {
-      return;
-    }
-
-    this.emails.removeAt(index);
   }
 
   protected getTodoOptionLabel(task: Task): string {
     const status = task.isCompleted ? 'выполнено' : 'в работе';
     return `${task.task} (${status})`;
   }
-
-  private createEmailControl(): FormControl<string> {
-    return this.fb.nonNullable.control('', [Validators.required, Validators.email]);
-  }
 }
+
